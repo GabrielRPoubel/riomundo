@@ -10,9 +10,9 @@ quote: A governança de resíduos exige continuidade nos investimentos em saneam
 readTime: 1 min de leitura
 format: Hardnews
 desk: Brasil
-cover: /uploads/reducao-lixoes-aterros-sanitarios-brasil.png
+cover: /uploads/reducao-lixoes-aterros-sanitarios-brasil.jpg
 coverAlt: Aumento de aterros e fechamento de lixões melhoram gestão de resíduos sólidos no Brasil
-caption: Arte editorial RioMundo
+caption: "Foto: Wikimedia Commons / (CC BY-SA 3.0)"
 ---
 
 O Panorama dos Resíduos Sólidos no Brasil, divulgado nesta segunda-feira (7) pela Associação Brasileira de Resíduos e Meio Ambiente (Abrema), aponta avanços relevantes na governança e destinação de lixo urbano no país. Entre 2024 e 2025, o volume de resíduos sólidos encaminhados adequadamente para aterros sanitários saltou de 41,4 milhões para 49 milhões de toneladas.
