@@ -10,7 +10,7 @@ format: Hardnews
 desk: Mundo
 cover: /uploads/aprovacao-trump-economia-27-porcento.jpg
 coverAlt: "Aprovação de Donald Trump na economia sobe para 27%, aponta pesquisa Reuters/Ipsos"
-caption: "Foto: Joyce N. Boghosian, the White House , Washington, DC. / Wikimedia Commons / (Public domain)"
+caption: "Foto: Office of the Director of National Intelligence / Wikimedia Commons / (Public domain)"
 ---
 
 A aprovação do presidente dos Estados Unidos, Donald Trump, na condução da economia subiu para 27%, segundo levantamento divulgado pela Reuters/Ipsos. O índice anterior era de 25%. A melhora sutil ocorre em um cenário de queda nos preços dos combustíveis no mercado norte-americano, que recuaram mais de 30% em relação aos picos registrados em setembro.
