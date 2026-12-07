@@ -12,7 +12,7 @@ format: Hardnews
 desk: Brasil
 cover: /uploads/nova-industria-brasil-politica-estado.jpg
 coverAlt: Governo defende Nova Indústria Brasil como política de Estado para fortalecer produção nacional
-caption: "Foto: Indústria no Brasil / Wikipédia (PT) / Wikimedia Commons"
+caption: "Foto: Shixart1985 / Wikimedia Commons / (CC BY 2.0)"
 ---
 
 A Nova Indústria Brasil (NIB) deve se consolidar como uma política de Estado permanente voltada ao fortalecimento da produção nacional, integrando diferentes cadeias produtivas com metas de desenvolvimento econômico, social e ambiental. A avaliação foi apresentada nesta segunda-feira (7) pelo ministro do Desenvolvimento, Indústria, Comércio e Serviços, Márcio Elias Rosa, na abertura do encontro Indústria 5.0 — O Encontro da Nova Indústria Brasil, promovido pela Agência Brasileira de Desenvolvimento Industrial (ABDI), em Brasília.
