@@ -11,7 +11,7 @@ format: Hardnews
 desk: Brasil
 cover: /uploads/fim-da-escala-6x1-veja-o-que-muda-nas-folgas-horas-extras-e-jornadas-apo.jpg
 coverAlt: "Fim da escala 6x1: veja o que muda nas folgas, horas extras e jornadas após decreto de Lula"
-caption: "Foto: lilaaburke / Flickr"
+caption: "Foto: Carteira de trabalho / Wikipédia (PT) / Wikimedia Commons"
 ---
 
 O fim da escala 6x1 avançou para uma nova etapa nesta semana. Depois que o Congresso promulgou a emenda constitucional, o Supremo Tribunal Federal (STF) definiu regras para a transição.
