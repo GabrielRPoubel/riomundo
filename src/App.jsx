@@ -7,6 +7,7 @@ import PersistentMediaHost from './components/PersistentMediaHost.jsx'
 import SiteLayout from './components/SiteLayout.jsx'
 import { MediaProvider, useMedia } from './context/MediaContext.jsx'
 import { cards, heroArticle, opinions, updates } from './data.js'
+import { assetUrl } from './utils/assets.js'
 
 function SectionCard({ id, label, Art, cover, coverBg, title, author, date, format, desk }) {
   return (
@@ -18,7 +19,7 @@ function SectionCard({ id, label, Art, cover, coverBg, title, author, date, form
       <a className="card-link" href={`#materia/${id}`}>
         <div className="card-art" style={coverBg ? { backgroundColor: coverBg } : undefined}>
           {cover ? (
-            <img className="card-cover" src={cover} alt="" aria-hidden="true" loading="lazy" />
+            <img className="card-cover" src={assetUrl(cover)} alt="" aria-hidden="true" loading="lazy" />
           ) : (
             <Art />
           )}

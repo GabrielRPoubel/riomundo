@@ -1,6 +1,7 @@
 import { useMedia } from '../context/MediaContext.jsx'
 import { podcastEpisodes } from '../data.js'
 import { parseMediaSource } from '../utils/media.js'
+import { assetUrl } from '../utils/assets.js'
 import SiteLayout from './SiteLayout.jsx'
 
 export default function PodcastsPage() {
@@ -63,7 +64,7 @@ export default function PodcastsPage() {
                       style={item.coverBg ? { backgroundColor: item.coverBg } : undefined}
                     >
                       <img
-                        src={item.cover || '/podcasts.png'}
+                        src={assetUrl(item.cover || '/podcasts.png')}
                         alt=""
                         aria-hidden="true"
                         loading="lazy"

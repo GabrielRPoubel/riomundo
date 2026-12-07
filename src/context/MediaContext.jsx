@@ -7,6 +7,7 @@ import {
   useState,
 } from 'react'
 import { getDemoAudioBlobUrl, parseMediaSource } from '../utils/media.js'
+import { assetUrl } from '../utils/assets.js'
 
 const MediaContext = createContext(null)
 
@@ -15,7 +16,9 @@ function normalizeTrack(raw, kind) {
   const resolvedSrc =
     parsed.provider === 'demo'
       ? getDemoAudioBlobUrl(`${kind}-${raw.id || raw.title || 'demo'}`, kind === 'video' ? 48 : 42)
-      : parsed.src
+      : parsed.provider === 'file'
+        ? assetUrl(parsed.src)
+        : parsed.src
 
   return {
     id: raw.id || `${kind}-${Date.now()}`,

@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react'
 import { useMedia } from '../context/MediaContext.jsx'
 import { interviewVideos } from '../data.js'
 import { parseMediaSource } from '../utils/media.js'
+import { assetUrl } from '../utils/assets.js'
 import { VideoTheaterSlot } from './MediaWidgets.jsx'
 import SiteLayout from './SiteLayout.jsx'
 
@@ -139,7 +140,7 @@ export default function EntrevistasPage() {
                         style={item.coverBg ? { backgroundColor: item.coverBg } : undefined}
                       >
                         <img
-                          src={item.cover || '/Entrevistas.png'}
+                          src={assetUrl(item.cover || '/Entrevistas.png')}
                           alt=""
                           aria-hidden="true"
                           loading="lazy"

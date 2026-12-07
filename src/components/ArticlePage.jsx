@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react'
 import { getArticleById } from '../data.js'
+import { assetUrl } from '../utils/assets.js'
 import { InlineAudioCard, VideoTheaterSlot } from './MediaWidgets.jsx'
 import SiteLayout from './SiteLayout.jsx'
 
@@ -113,7 +114,7 @@ export default function ArticlePage({ id }) {
                   }
                   style={article.coverBg ? { backgroundColor: article.coverBg } : undefined}
                 >
-                  <img src={article.cover} alt={article.coverAlt} />
+                  <img src={assetUrl(article.cover)} alt={article.coverAlt} />
                 </div>
               ) : (
                 <div className="article-cover-art">
@@ -158,7 +159,7 @@ export default function ArticlePage({ id }) {
               return (
                 <figure className="article-cover" key={index}>
                   <div className="article-cover-frame">
-                    <img src={block.src} alt={block.alt || ''} />
+                    <img src={assetUrl(block.src)} alt={block.alt || ''} />
                   </div>
                   {block.alt && <figcaption>{block.alt}</figcaption>}
                 </figure>

@@ -248,6 +248,139 @@ a {
   text-align: right;
 }
 
+/* ---------- Animação de fogo — Iniciativa Brasa ---------- */
+
+.brasa-link {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.45em;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.brasa-word {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  padding-bottom: 1px;
+  border-bottom: 2px solid transparent;
+  transition: color 0.22s ease, text-shadow 0.22s ease, border-color 0.22s ease;
+}
+
+.brasa-flames {
+  position: absolute;
+  left: 50%;
+  bottom: calc(100% - 2px);
+  transform: translateX(-50%) scale(0.55);
+  transform-origin: bottom center;
+  width: 34px;
+  height: 24px;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.22s ease, transform 0.22s ease;
+}
+
+.brasa-flame-svg {
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  width: 18px;
+  height: 22px;
+  transform: translateX(-50%);
+  transform-origin: bottom center;
+  filter: drop-shadow(0 0 4px rgb(255 110 20 / 70%));
+}
+
+.brasa-flame-svg .flame-outer {
+  fill: #ff5a1f;
+}
+
+.brasa-flame-svg .flame-inner {
+  fill: #ffd43b;
+}
+
+.brasa-spark {
+  position: absolute;
+  bottom: 4px;
+  width: 3px;
+  height: 3px;
+  border-radius: 50%;
+  background: #ffb347;
+  opacity: 0;
+}
+
+.brasa-spark.s1 {
+  left: 6px;
+}
+
+.brasa-spark.s2 {
+  left: 16px;
+  background: #ff6b1a;
+}
+
+.brasa-spark.s3 {
+  left: 25px;
+  background: #ffd43b;
+}
+
+.brasa-link:hover .brasa-word,
+.brasa-link:focus-visible .brasa-word {
+  color: #d9480f;
+  border-bottom-color: #ff6b1a;
+  text-shadow:
+    0 0 8px rgb(255 115 29 / 60%),
+    0 -2px 10px rgb(255 196 46 / 50%);
+}
+
+.brasa-link:hover .brasa-flames,
+.brasa-link:focus-visible .brasa-flames {
+  opacity: 1;
+  transform: translateX(-50%) scale(1);
+}
+
+.brasa-link:hover .brasa-flame-svg,
+.brasa-link:focus-visible .brasa-flame-svg {
+  animation: brasaFlicker 0.55s ease-in-out infinite alternate;
+}
+
+.brasa-link:hover .brasa-spark.s1,
+.brasa-link:focus-visible .brasa-spark.s1 {
+  animation: brasaSparkRise 0.85s ease-out infinite;
+}
+
+.brasa-link:hover .brasa-spark.s2,
+.brasa-link:focus-visible .brasa-spark.s2 {
+  animation: brasaSparkRise 0.72s ease-out 0.22s infinite;
+}
+
+.brasa-link:hover .brasa-spark.s3,
+.brasa-link:focus-visible .brasa-spark.s3 {
+  animation: brasaSparkRise 0.9s ease-out 0.4s infinite;
+}
+
+@keyframes brasaFlicker {
+  0% {
+    transform: translateX(-50%) scale(0.95, 0.94) rotate(-3deg);
+  }
+  50% {
+    transform: translateX(-50%) scale(1.06, 1.08) rotate(2deg);
+  }
+  100% {
+    transform: translateX(-50%) scale(0.98, 1.02) rotate(-2deg);
+  }
+}
+
+@keyframes brasaSparkRise {
+  0% {
+    transform: translateY(0) scale(1);
+    opacity: 0.95;
+  }
+  100% {
+    transform: translateY(-16px) scale(0.3);
+    opacity: 0;
+  }
+}
+
 .nav-list {
   display: flex;
   flex: 1 1 auto;

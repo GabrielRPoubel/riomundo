@@ -1,6 +1,7 @@
 import { useEffect, useRef } from 'react'
 import { useMedia } from '../context/MediaContext.jsx'
 import { parseMediaSource } from '../utils/media.js'
+import { assetUrl } from '../utils/assets.js'
 
 // Espaço reservado no layout onde o player persistente de vídeo se encaixa
 // sem desmontar o <video> ou o <iframe> ao trocar de página.
@@ -40,7 +41,7 @@ export function VideoTheaterSlot({ track }) {
           style={track.coverBg ? { backgroundColor: track.coverBg } : undefined}
         >
           {track.cover && (
-            <img className="video-slot-cover" src={track.cover} alt="" aria-hidden="true" />
+            <img className="video-slot-cover" src={assetUrl(track.cover)} alt="" aria-hidden="true" />
           )}
           <div className="video-slot-scrim">
             <div className="video-slot-badges">

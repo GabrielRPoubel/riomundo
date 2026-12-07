@@ -1,6 +1,7 @@
 import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { useMedia } from '../context/MediaContext.jsx'
 import { formatTime } from '../utils/media.js'
+import { assetUrl } from '../utils/assets.js'
 
 const RATES = [1, 1.25, 1.5, 2]
 
@@ -128,7 +129,7 @@ function PersistentAudioDock() {
             style={audioTrack.coverBg ? { backgroundColor: audioTrack.coverBg } : undefined}
           >
             {audioTrack.cover ? (
-              <img src={audioTrack.cover} alt="" aria-hidden="true" />
+              <img src={assetUrl(audioTrack.cover)} alt="" aria-hidden="true" />
             ) : (
               <span className="audio-dock-badge-icon" aria-hidden="true">♪</span>
             )}
@@ -578,7 +579,7 @@ function PersistentVideoHost() {
                   {videoTrack.cover && (
                     <img
                       className="demo-video-thumb"
-                      src={videoTrack.cover}
+                      src={assetUrl(videoTrack.cover)}
                       alt=""
                       aria-hidden="true"
                     />

@@ -13,6 +13,7 @@ import {
   slugifyId,
 } from '../utils/markdown.js'
 import { parseMediaSource } from '../utils/media.js'
+import { assetUrl } from '../utils/assets.js'
 import SiteLayout from './SiteLayout.jsx'
 
 const DEFAULT_THUMBS = [
@@ -1201,7 +1202,7 @@ export default function EditorPage({ initialId = null }) {
                       data-ai-thumb={img.url}
                       onClick={() => updateField('cover', img.url)}
                     >
-                      <img src={img.url} alt={img.name} loading="lazy" />
+                      <img src={assetUrl(img.url)} alt={img.name} loading="lazy" />
                       <span className="thumb-option-label">{img.name}</span>
                     </button>
                   )
@@ -1542,7 +1543,7 @@ export default function EditorPage({ initialId = null }) {
                         : undefined
                     }
                   >
-                    <img src={normalizedDraft.cover} alt={normalizedDraft.coverAlt} />
+                    <img src={assetUrl(normalizedDraft.cover)} alt={normalizedDraft.coverAlt} />
                   </div>
                 )}
 

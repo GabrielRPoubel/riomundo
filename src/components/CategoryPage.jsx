@@ -1,4 +1,5 @@
 import { categories, publications } from '../data.js'
+import { assetUrl } from '../utils/assets.js'
 import EntrevistasPage from './EntrevistasPage.jsx'
 import PodcastsPage from './PodcastsPage.jsx'
 import SiteLayout from './SiteLayout.jsx'
@@ -34,7 +35,7 @@ export default function CategoryPage({ slug }) {
                   {item.cover ? (
                     <img
                       className="card-cover"
-                      src={item.cover}
+                      src={assetUrl(item.cover)}
                       alt=""
                       aria-hidden="true"
                       loading="lazy"
