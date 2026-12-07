@@ -1,8 +1,11 @@
 /**
- * RIO MUNDO — Arquitetura Modular Bauhaus (Web Components + Sanitização + Roteamento)
+ * RIO MUNDO — Arquitetura Modular Bauhaus V2 (Refinada)
+ * - Grade modular sem buracos (calcula spans completos de 3 colunas por linha)
+ * - Superfícies harmonizadas (papel, creme e selos semânticos)
+ * - Ilustrações geométricas Bauhaus SVG por editoria/tema
+ * - Contadores dinâmicos alinhados ao acervo real
  */
 
-// 1. Sanitização de texto e cálculo exato de tempo de leitura (Prioridades 1, 2 e 3)
 function sanitizeText(raw) {
   if (!raw || typeof raw !== 'string') return '';
   return raw
@@ -33,7 +36,62 @@ function getFormatSymbol(formato) {
   return '<span class="sym-sq" aria-hidden="true"></span>';
 }
 
-// 2. Web Component <rm-card> (Proposta 3: Componentes Modulares)
+// Gerador de composições geométricas Bauhaus SVG por editoria e formato
+function getBauhausArtworkSVG(editoria = 'Brasil', formato = 'Notícia', compact = false) {
+  const viewBox = compact ? '0 0 320 180' : '0 0 640 220';
+
+  if (editoria === 'Rio') {
+    return `
+      <svg viewBox="${viewBox}" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <rect width="100%" height="100%" fill="#E5D9C3"/>
+        <circle cx="${compact ? 245 : 510}" cy="${compact ? 52 : 68}" r="${compact ? 26 : 36}" fill="#D4C2A1" stroke="#141815" stroke-width="2"/>
+        <polygon points="${compact ? '20,180 110,48 200,180' : '50,220 210,45 370,220'}" fill="#234733" stroke="#141815" stroke-width="2"/>
+        <polygon points="${compact ? '125,180 205,78 285,180' : '260,220 390,82 520,220'}" fill="#7D9681" stroke="#141815" stroke-width="2"/>
+        <rect x="0" y="${compact ? 148 : 178}" width="100%" height="${compact ? 32 : 42}" fill="#141815"/>
+        <line x1="0" y1="${compact ? 162 : 196}" x2="100%" y2="${compact ? 162 : 196}" stroke="#F4EFE6" stroke-width="2" stroke-dasharray="14 10"/>
+      </svg>
+    `;
+  }
+
+  if (editoria === 'Mundo') {
+    return `
+      <svg viewBox="${viewBox}" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <rect width="100%" height="100%" fill="#FAF7F1"/>
+        <rect x="${compact ? 24 : 60}" y="${compact ? 22 : 28}" width="${compact ? 136 : 164}" height="${compact ? 136 : 164}" fill="#7D9681" stroke="#141815" stroke-width="2"/>
+        <circle cx="${compact ? 185 : 350}" cy="${compact ? 90 : 110}" r="${compact ? 58 : 76}" fill="#E5D9C3" stroke="#141815" stroke-width="2"/>
+        <ellipse cx="${compact ? 185 : 350}" cy="${compact ? 90 : 110}" rx="${compact ? 26 : 34}" ry="${compact ? 58 : 76}" stroke="#141815" stroke-width="2"/>
+        <line x1="${compact ? 127 : 274}" y1="${compact ? 90 : 110}" x2="${compact ? 243 : 426}" y2="${compact ? 90 : 110}" stroke="#141815" stroke-width="2"/>
+        <rect x="${compact ? 250 : 475}" y="${compact ? 35 : 42}" width="${compact ? 42 : 95}" height="${compact ? 110 : 136}" fill="#234733" stroke="#141815" stroke-width="2"/>
+      </svg>
+    `;
+  }
+
+  if (editoria === 'Economia') {
+    return `
+      <svg viewBox="${viewBox}" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <rect width="100%" height="100%" fill="#E5D9C3"/>
+        <rect x="${compact ? 26 : 65}" y="${compact ? 96 : 118}" width="${compact ? 44 : 88}" height="${compact ? 64 : 82}" fill="#7D9681" stroke="#141815" stroke-width="2"/>
+        <rect x="${compact ? 84 : 175}" y="${compact ? 68 : 82}" width="${compact ? 44 : 88}" height="${compact ? 92 : 118}" fill="#234733" stroke="#141815" stroke-width="2"/>
+        <rect x="${compact ? 142 : 285}" y="${compact ? 38 : 44}" width="${compact ? 44 : 88}" height="${compact ? 122 : 156}" fill="#141815"/>
+        <circle cx="${compact ? 248 : 495}" cy="${compact ? 74 : 92}" r="${compact ? 36 : 52}" fill="#FAF7F1" stroke="#141815" stroke-width="2"/>
+        <line x1="${compact ? 20 : 45}" y1="${compact ? 160 : 200}" x2="${compact ? 300 : 595}" y2="${compact ? 160 : 200}" stroke="#141815" stroke-width="2.5"/>
+      </svg>
+    `;
+  }
+
+  // Padrão Brasil / Arquitetura Nacional
+  return `
+    <svg viewBox="${viewBox}" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <rect width="100%" height="100%" fill="#E5D9C3"/>
+      <rect x="${compact ? 22 : 48}" y="${compact ? 22 : 28}" width="${compact ? 110 : 185}" height="${compact ? 136 : 164}" fill="#234733" stroke="#141815" stroke-width="2"/>
+      <polygon points="${compact ? '132,158 215,22 215,158' : '233,192 405,28 405,192'}" fill="#7D9681" stroke="#141815" stroke-width="2"/>
+      <circle cx="${compact ? 256 : 505}" cy="${compact ? 68 : 84}" r="${compact ? 34 : 48}" fill="#FAF7F1" stroke="#141815" stroke-width="2"/>
+      <rect x="${compact ? 222 : 430}" y="${compact ? 116 : 146}" width="${compact ? 72 : 155}" height="${compact ? 42 : 46}" fill="#141815"/>
+    </svg>
+  `;
+}
+
+// Web Component <rm-card>
 class RmCard extends HTMLElement {
   set post(data) {
     this._post = data;
@@ -50,6 +108,8 @@ class RmCard extends HTMLElement {
 
     this.setAttribute('data-format', p.formato);
     this.setAttribute('data-editoria', p.editoria);
+    this.classList.toggle('is-row-end', Boolean(p.isRowEnd));
+
     if (p.span === 2) {
       this.setAttribute('data-span', '2');
     } else {
@@ -58,29 +118,44 @@ class RmCard extends HTMLElement {
 
     const actionLabel = p.formato === 'Podcast' ? 'OUVIR / LER →' : 'LER ARTIGO →';
 
-    this.innerHTML = `
-      <article class="card-inner">
-        <div>
-          <div class="card-top">
-            <div class="badge-group">
-              <span class="format-pill">
-                ${getFormatSymbol(p.formato)}
-                <span>${escapeHTML(p.formato)}</span>
-              </span>
-              <span class="editoria-tag">${escapeHTML(p.editoria)}</span>
-            </div>
-            <span class="read-time">${String(mins).padStart(2, '0')} MIN</span>
+    const mainContentHTML = `
+      <div>
+        <div class="card-top">
+          <div class="badge-group">
+            <span class="format-pill">
+              ${getFormatSymbol(p.formato)}
+              <span>${escapeHTML(p.formato)}</span>
+            </span>
+            <span class="editoria-tag">${escapeHTML(p.editoria)}</span>
           </div>
-
-          <h3 class="card-title">
-            <a href="#/artigo/${encodeURIComponent(p.id)}" data-open-article="${escapeHTML(p.id)}">
-              ${escapeHTML(title)}
-            </a>
-          </h3>
-
-          <p class="card-excerpt">${escapeHTML(excerpt)}</p>
+          <span class="read-time">${String(mins).padStart(2, '0')} MIN</span>
         </div>
 
+        <h3 class="card-title">
+          <a href="#/artigo/${encodeURIComponent(p.id)}" data-open-article="${escapeHTML(p.id)}">
+            ${escapeHTML(title)}
+          </a>
+        </h3>
+
+        <p class="card-excerpt">${escapeHTML(excerpt)}</p>
+      </div>
+    `;
+
+    const middleLayout =
+      p.span === 2
+        ? `
+          <div class="card-featured-split">
+            ${mainContentHTML}
+            <div class="card-art-frame">
+              ${getBauhausArtworkSVG(p.editoria, p.formato, true)}
+            </div>
+          </div>
+        `
+        : mainContentHTML;
+
+    this.innerHTML = `
+      <article class="card-inner">
+        ${middleLayout}
         <div class="card-bottom">
           <span>${escapeHTML(p.author)} • ${escapeHTML(p.date)}</span>
           <a href="#/artigo/${encodeURIComponent(p.id)}" class="card-action" data-open-article="${escapeHTML(p.id)}">
@@ -96,10 +171,10 @@ if (!customElements.get('rm-card')) {
   customElements.define('rm-card', RmCard);
 }
 
-// 3. Estado Global da Aplicação
+// Estado Global
 const state = {
   posts: [],
-  filterType: 'all',      // 'all' | 'format' | 'tag'
+  filterType: 'all',
   filterValue: 'todos',
   editoria: 'Todas',
   search: '',
@@ -125,10 +200,10 @@ const elements = {
   relatedList: document.getElementById('related-articles-list'),
   progressContainer: document.getElementById('reading-progress'),
   progressBar: document.getElementById('reading-progress-bar'),
-  editionDate: document.getElementById('edition-date')
+  editionDate: document.getElementById('edition-date'),
+  opinionCounter: document.getElementById('opinion-counter')
 };
 
-// 4. Inicialização e Carregamento de Dados
 async function init() {
   const now = new Date();
   elements.editionDate.textContent = `EDIÇÃO • ${now.toLocaleDateString('pt-BR')}`;
@@ -147,13 +222,16 @@ async function init() {
     state.posts = [];
   }
 
+  // Atualiza contador dinâmico no cabeçalho
+  const totalOpinion = state.posts.filter((p) => p.formato === 'Opinião').length;
+  elements.opinionCounter.textContent = `${state.posts.length} PUBLICAÇÕES • ${totalOpinion} OPINIÕES`;
+
   renderHero();
   renderFeed();
   bindEvents();
   handleHashRoute();
 }
 
-// 5. Renderização da Dobra Principal Assimétrica
 function renderHero() {
   if (!state.posts.length) return;
 
@@ -165,17 +243,22 @@ function renderHero() {
   const leadMins = computeReadingMinutes(lead.content);
 
   elements.heroLead.innerHTML = `
-    <div class="hero-lead__banner">
-      <div class="hero-lead__kicker">
-        <span>${escapeHTML(lead.formato)} — DESTAQUE</span>
-        <span>•</span>
-        <span>${escapeHTML(lead.editoria)}</span>
+    <div>
+      <div class="hero-lead__banner">
+        <div class="hero-lead__kicker">
+          <span>${escapeHTML(lead.formato)} — DESTAQUE</span>
+          <span>•</span>
+          <span>${escapeHTML(lead.editoria)}</span>
+        </div>
+        <h1 class="hero-lead__title">
+          <a href="#/artigo/${encodeURIComponent(lead.id)}" data-open-article="${escapeHTML(lead.id)}">
+            ${escapeHTML(lead.title)}
+          </a>
+        </h1>
       </div>
-      <h1 class="hero-lead__title">
-        <a href="#/artigo/${encodeURIComponent(lead.id)}" data-open-article="${escapeHTML(lead.id)}">
-          ${escapeHTML(lead.title)}
-        </a>
-      </h1>
+      <div class="hero-lead__artwork">
+        ${getBauhausArtworkSVG(lead.editoria, lead.formato, false)}
+      </div>
     </div>
     <div class="hero-lead__body">
       <p class="hero-lead__excerpt">${escapeHTML(lead.excerpt)}</p>
@@ -239,7 +322,6 @@ function renderHero() {
     .join('');
 }
 
-// 6. Filtragem e Renderização da Grade Modular
 function getFilteredPosts() {
   return state.posts.filter((post) => {
     if (state.filterType === 'format' && post.formato !== state.filterValue) {
@@ -259,6 +341,45 @@ function getFilteredPosts() {
     }
     return true;
   });
+}
+
+// Calcula layout fechado em blocos de 3 colunas (evita lacunas e ajusta borda direita)
+function computeBalancedGridItems(posts) {
+  const layoutItems = [];
+  let colCursor = 0;
+
+  for (let i = 0; i < posts.length; i++) {
+    const post = posts[i];
+    const remainingSlotsInRow = 3 - colCursor;
+    const isLastItem = i === posts.length - 1;
+
+    // Decide se o item deve ocupar 2 colunas:
+    // - Primeiro item ou artigos de opinião/destaque quando houver espaço na linha
+    // - Ou para fechar uma linha que ficaria com 1 espaço sobrando no final
+    let desiredSpan = i === 0 || post.formato === 'Opinião' ? 2 : 1;
+
+    if (desiredSpan === 2 && remainingSlotsInRow < 2) {
+      desiredSpan = 1;
+    }
+
+    if (isLastItem && remainingSlotsInRow === 2) {
+      desiredSpan = 2;
+    }
+
+    colCursor += desiredSpan;
+    const isRowEnd = colCursor === 3;
+    if (colCursor >= 3) {
+      colCursor = 0;
+    }
+
+    layoutItems.push({
+      ...post,
+      span: desiredSpan,
+      isRowEnd
+    });
+  }
+
+  return layoutItems;
 }
 
 function renderFeed() {
@@ -284,19 +405,17 @@ function renderFeed() {
     return;
   }
 
-  visible.forEach((post, index) => {
+  const balancedItems = computeBalancedGridItems(visible);
+
+  balancedItems.forEach((item) => {
     const card = document.createElement('rm-card');
-    const mins = computeReadingMinutes(post.content);
-    // Destaques longos ou primeiro item ganham largura dupla na grade Bauhaus
-    const span = index === 0 || mins >= 5 ? 2 : 1;
-    card.post = { ...post, span };
+    card.post = item;
     elements.modularFeed.appendChild(card);
   });
 
   elements.feedFooter.hidden = visible.length >= filtered.length;
 }
 
-// 7. Visão Interna de Leitura com Barra de Progresso
 function openArticle(id) {
   const post = state.posts.find((p) => p.id === id);
   if (!post) return;
@@ -312,15 +431,17 @@ function openArticle(id) {
     <div class="meta-line">POR ${escapeHTML(post.author)} • PUBLICADO EM ${escapeHTML(post.date)}</div>
   `;
 
-  const bodyHtml = post.content
-    .map((paragraph, index) => {
-      let block = `<p>${escapeHTML(paragraph)}</p>`;
-      if (index === 1 && post.quote) {
-        block += `<blockquote class="article-pullquote">“${escapeHTML(post.quote)}”</blockquote>`;
-      }
-      return block;
-    })
-    .join('');
+  const bodyHtml =
+    `<div class="article-artwork">${getBauhausArtworkSVG(post.editoria, post.formato, false)}</div>` +
+    post.content
+      .map((paragraph, index) => {
+        let block = `<p>${escapeHTML(paragraph)}</p>`;
+        if (index === 1 && post.quote) {
+          block += `<blockquote class="article-pullquote">“${escapeHTML(post.quote)}”</blockquote>`;
+        }
+        return block;
+      })
+      .join('');
 
   elements.articleBody.innerHTML = bodyHtml;
 
@@ -379,9 +500,7 @@ function handleHashRoute() {
   }
 }
 
-// 8. Eventos de Interação
 function bindEvents() {
-  // Navegação superior
   document.querySelectorAll('.nav-btn').forEach((btn) => {
     btn.addEventListener('click', () => {
       closeArticle();
@@ -395,7 +514,6 @@ function bindEvents() {
     });
   });
 
-  // Abas de Editoria
   document.querySelectorAll('.tab-chip').forEach((chip) => {
     chip.addEventListener('click', () => {
       document.querySelectorAll('.tab-chip').forEach((c) => c.classList.remove('is-selected'));
@@ -407,14 +525,12 @@ function bindEvents() {
     });
   });
 
-  // Busca
   elements.searchInput.addEventListener('input', (e) => {
     state.search = e.target.value.trim();
     state.visibleLimit = 6;
     renderFeed();
   });
 
-  // Limpar filtros
   elements.clearBtn.addEventListener('click', () => {
     state.filterType = 'all';
     state.filterValue = 'todos';
@@ -433,13 +549,11 @@ function bindEvents() {
     renderFeed();
   });
 
-  // Carregar mais
   elements.loadMoreBtn.addEventListener('click', () => {
     state.visibleLimit += 6;
     renderFeed();
   });
 
-  // Delegação de clique para abrir artigos
   document.addEventListener('click', (e) => {
     const link = e.target.closest('[data-open-article]');
     if (link) {
