@@ -43,17 +43,21 @@ function Updates() {
   return (
     <section className="panel" id="atualizacoes" aria-labelledby="updates-title">
       <h2 className="panel-head" id="updates-title">Últimas atualizações</h2>
-      <div className="update-list">
-        {updates.map((item) => (
-          <a className="update" key={item.id} href={`#materia/${item.id}`}>
-            <span className="update-number" aria-hidden="true">{item.number}</span>
-            <span className="update-body">
-              <span className="update-title">{item.title}</span>
-              <span className="update-date">{item.date}</span>
-            </span>
-          </a>
-        ))}
-      </div>
+      {updates.length > 0 ? (
+        <div className="update-list">
+          {updates.map((item) => (
+            <a className="update" key={item.id} href={`#materia/${item.id}`}>
+              <span className="update-number" aria-hidden="true">{item.number}</span>
+              <span className="update-body">
+                <span className="update-title">{item.title}</span>
+                <span className="update-date">{item.date}</span>
+              </span>
+            </a>
+          ))}
+        </div>
+      ) : (
+        <p className="panel-empty">Novas atualizações em breve.</p>
+      )}
     </section>
   )
 }
@@ -62,22 +66,26 @@ function Opinions() {
   return (
     <section className="panel" id="opinioes" aria-labelledby="opinions-title">
       <h2 className="panel-head" id="opinions-title">Opiniões</h2>
-      <div className="opinion-list">
-        {opinions.map((item) => (
-          <a className="opinion" key={item.id} href={`#materia/${item.id}`}>
-            <span className="opinion-title">{item.title}</span>
-            <span className="opinion-meta">
-              Por {item.author}
-              <br />
-              {item.date}
-            </span>
-            <span className="opinion-foot">
-              <span>{item.format}</span>
-              <span>{item.desk}</span>
-            </span>
-          </a>
-        ))}
-      </div>
+      {opinions.length > 0 ? (
+        <div className="opinion-list">
+          {opinions.map((item) => (
+            <a className="opinion" key={item.id} href={`#materia/${item.id}`}>
+              <span className="opinion-title">{item.title}</span>
+              <span className="opinion-meta">
+                Por {item.author}
+                <br />
+                {item.date}
+              </span>
+              <span className="opinion-foot">
+                <span>{item.format}</span>
+                <span>{item.desk}</span>
+              </span>
+            </a>
+          ))}
+        </div>
+      ) : (
+        <p className="panel-empty">Novos textos de opinião em breve.</p>
+      )}
     </section>
   )
 }
@@ -91,7 +99,7 @@ function readRoute() {
     return { type: 'editor', id: decodeURIComponent(hash.slice('#editor/'.length)) }
   }
   if (hash === '#materia') {
-    return { type: 'article', id: heroArticle.id }
+    return { type: 'article', id: heroArticle?.id || null }
   }
   if (hash.startsWith('#materia/')) {
     return { type: 'article', id: decodeURIComponent(hash.slice('#materia/'.length)) }
@@ -127,27 +135,54 @@ function AppContent() {
     pageView = (
       <SiteLayout>
         <main className="layout" id="conteudo">
-          <article className="hero" id="manchete">
-            <div className="hero-art">
-              <HeroArt />
-              <span className="hero-tag">{heroArticle.tag}</span>
-            </div>
-            <div className="hero-content">
-              <h1 className="hero-title">{heroArticle.title}</h1>
-              <span className="hero-kicker">{heroArticle.badge}</span>
-              <p className="hero-lead">{heroArticle.lead}</p>
-              <div className="hero-extra">
-                <span className="read-time">{heroArticle.readTime}</span>
-                <blockquote className="hero-quote">{heroArticle.quote}</blockquote>
+          {heroArticle ? (
+            <article className="hero" id="manchete">
+              <div className="hero-art">
+                {heroArticle.cover ? (
+                  <img
+                    className="hero-cover"
+                    src={assetUrl(heroArticle.cover)}
+                    alt={heroArticle.coverAlt || heroArticle.title}
+                  />
+                ) : (
+                  <HeroArt />
+                )}
+                <span className="hero-tag">{heroArticle.tag}</span>
               </div>
-              <p className="hero-byline">
-                {heroArticle.author} · {heroArticle.date}
-              </p>
-              <a className="read-button" href={`#materia/${heroArticle.id}`}>
-                Ler matéria <span className="read-arrow" aria-hidden="true">→</span>
-              </a>
-            </div>
-          </article>
+              <div className="hero-content">
+                <h1 className="hero-title">{heroArticle.title}</h1>
+                <span className="hero-kicker">{heroArticle.badge}</span>
+                {heroArticle.lead && <p className="hero-lead">{heroArticle.lead}</p>}
+                <div className="hero-extra">
+                  {heroArticle.readTime && (
+                    <span className="read-time">{heroArticle.readTime}</span>
+                  )}
+                  {heroArticle.quote && (
+                    <blockquote className="hero-quote">{heroArticle.quote}</blockquote>
+                  )}
+                </div>
+                <p className="hero-byline">
+                  {heroArticle.author} · {heroArticle.date}
+                </p>
+                <a className="read-button" href={`#materia/${heroArticle.id}`}>
+                  Ler matéria <span className="read-arrow" aria-hidden="true">→</span>
+                </a>
+              </div>
+            </article>
+          ) : (
+            <article className="hero" id="manchete">
+              <div className="hero-art">
+                <HeroArt />
+                <span className="hero-tag">Redação · RioMundo</span>
+              </div>
+              <div className="hero-content">
+                <h1 className="hero-title">Novas matérias em breve</h1>
+                <p className="hero-lead">
+                  A redação do RioMundo está atualizando as próximas reportagens e análises.
+                </p>
+              </div>
+            </article>
+          )}
 
           <div className="card-grid" id="destaques">
             {cards.map((card) => (

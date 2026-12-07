@@ -375,7 +375,7 @@ export default function EditorPage({ initialId = null }) {
         byId.set(md.id, { ...md, isMarkdownFile: true })
       }
     }
-    if (!byId.has(heroArticle.id)) {
+    if (heroArticle && !byId.has(heroArticle.id)) {
       byId.set(heroArticle.id, { ...heroArticle, isMarkdownFile: true })
     }
     for (const pub of publications) {

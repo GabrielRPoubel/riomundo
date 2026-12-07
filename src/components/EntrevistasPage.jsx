@@ -22,8 +22,6 @@ export default function EntrevistasPage() {
     return interviewVideos[0]?.id || ''
   })
 
-  // Se o usuário voltar para Entrevistas via botão "Abrir palco" do miniplayer,
-  // seleciona o vídeo que já está em reprodução para encaixá-lo no palco sem recarregar.
   useEffect(() => {
     if (videoTrack && !videoForceFloating) {
       const exists = interviewVideos.some((v) => v.id === videoTrack.id)
@@ -32,6 +30,44 @@ export default function EntrevistasPage() {
       }
     }
   }, [videoTrack?.id, videoForceFloating])
+
+  if (interviewVideos.length === 0) {
+    return (
+      <SiteLayout pageClassName="category-page entrevistas-page" activeSlug="entrevistas">
+        <section className="category" id="conteudo">
+          <header className="category-header">
+            <a className="back-link" href="#top">← Voltar à capa</a>
+            <span className="article-kicker">Categoria · Entrevistas</span>
+            <h1 className="category-title">Entrevistas</h1>
+          </header>
+
+          <div className="coming-soon-wrap">
+            <div className="coming-soon-card">
+              <div className="coming-soon-art" style={{ backgroundColor: '#d7e59e' }}>
+                <img
+                  src={assetUrl('/Entrevistas.png')}
+                  alt="Entrevistas RioMundo em breve"
+                />
+              </div>
+              <div className="coming-soon-body">
+                <span className="coming-soon-badge">Em breve</span>
+                <h2 className="coming-soon-title">
+                  Nossas entrevistas em vídeo chegam em breve
+                </h2>
+                <p className="coming-soon-text">
+                  Estamos produzindo conversas especiais em vídeo com lideranças, pesquisadores e
+                  nomes que ajudam a pensar o presente e o futuro do Rio e do Brasil.
+                </p>
+                <a className="read-button" href="#top">
+                  ← Voltar para a capa
+                </a>
+              </div>
+            </div>
+          </div>
+        </section>
+      </SiteLayout>
+    )
+  }
 
   const selected = interviewVideos.find((item) => item.id === selectedId) || interviewVideos[0]
 
