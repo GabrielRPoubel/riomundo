@@ -62,6 +62,30 @@ function stripInlineMarkdown(text) {
     .trim()
 }
 
+function extractOpeningParagraphs(md, maxParagraphs = 3, maxChars = 900) {
+  const leadNorm = stripInlineMarkdown(md.lead || '').toLowerCase()
+  const paragraphs = (md.blocks || [])
+    .filter((block) => block.type === 'paragraph' && block.text)
+    .map((block) => stripInlineMarkdown(block.text))
+    .filter((text) => text && !/^com informações/i.test(text))
+    .filter((text) => !leadNorm || text.toLowerCase() !== leadNorm)
+
+  const selected = []
+  let total = 0
+  for (const para of paragraphs) {
+    if (selected.length >= maxParagraphs) break
+    const remaining = maxChars - total
+    if (remaining < 90 && selected.length > 0) break
+    if (para.length > remaining) {
+      selected.push(`${para.slice(0, Math.max(80, remaining - 1)).trimEnd()}…`)
+      break
+    }
+    selected.push(para)
+    total += para.length
+  }
+  return selected
+}
+
 function extractOpeningText(md) {
   const paragraphs = (md.blocks || [])
     .filter((block) => block.type === 'paragraph' && block.text)
@@ -93,6 +117,7 @@ function toPublicationItem(md, index) {
     title: md.title || md.id,
     lead: md.lead || '',
     excerpt: extractOpeningText(md),
+    openingParagraphs: extractOpeningParagraphs(md),
     quote: md.quote || '',
     author: md.author || 'Redação Rio Mundo',
     date: md.date || '',

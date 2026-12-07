@@ -163,6 +163,13 @@ function AppContent() {
                     <blockquote className="hero-quote">{heroArticle.quote}</blockquote>
                   )}
                 </div>
+                {heroArticle.openingParagraphs?.length > 0 && (
+                  <div className="hero-preview">
+                    {heroArticle.openingParagraphs.map((paragraph, idx) => (
+                      <p key={idx}>{paragraph}</p>
+                    ))}
+                  </div>
+                )}
                 <p className="hero-byline">
                   {heroArticle.author} · {heroArticle.date}
                 </p>
