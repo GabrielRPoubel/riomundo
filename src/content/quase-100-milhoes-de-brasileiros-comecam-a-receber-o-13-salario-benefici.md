@@ -11,7 +11,7 @@ format: Hardnews
 desk: Brasil
 cover: /uploads/quase-100-milhoes-de-brasileiros-comecam-a-receber-o-13-salario-benefici.jpg
 coverAlt: Quase 100 milhões de brasileiros começam a receber o 13º salário; benefício deve movimentar R$ 400 bilhões na economia
-caption: "Foto: Oleg Yunakov / Wikimedia Commons / (CC BY-SA 4.0)"
+caption: "Foto: Wilfredo Rodríguez (Wilfredor) / Wikimedia Commons / (CC0)"
 ---
 
 Cem milhões de brasileiros já começaram a receber a primeira parcela do décimo-terceiro. A prioridade de muita gente é quitar dívidas em atraso. Mas, o dinheiro também vai aquecer o comércio, neste fim de ano.
