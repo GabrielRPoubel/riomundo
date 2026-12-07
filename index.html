@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rio Mundo — Uma nova visão do Brasil</title>
+  <meta name="description" content="Rio Mundo — Notícias sobre o Rio e o mundo pela ótica de uma esquerda não identitária.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=IBM+Plex+Mono:wght@500;600&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/bauhaus.css">
+</head>
+<body>
+  <a href="#conteudo-principal" class="skip-link">Pular para o conteúdo</a>
+
+  <!-- Barra de Progresso de Leitura (Ativa no modo artigo) -->
+  <div class="reading-progress" id="reading-progress" aria-hidden="true">
+    <div class="reading-progress__bar" id="reading-progress-bar"></div>
+  </div>
+
+  <!-- Cabeçalho Construtivo -->
+  <header class="site-header">
+    <div class="header-top">
+      <div class="brand-cell">
+        <a href="#/" class="brand-link" data-route="home" aria-label="Rio Mundo — Página Inicial">
+          <svg class="brand-mark" width="38" height="38" viewBox="0 0 38 38" fill="none" aria-hidden="true">
+            <rect x="1" y="1" width="36" height="36" fill="#F4EFE6" stroke="#141815" stroke-width="2"/>
+            <rect x="1" y="1" width="18" height="18" fill="#234733"/>
+            <circle cx="28" cy="10" r="7" fill="#C9B48B" stroke="#141815" stroke-width="1.5"/>
+            <polygon points="1,37 19,19 19,37" fill="#7D9681"/>
+            <rect x="21" y="21" width="14" height="14" fill="#141815"/>
+          </svg>
+          <div class="brand-text">
+            <span class="brand-title">RIO MUNDO</span>
+            <span class="brand-tagline">Uma nova visão do Brasil</span>
+          </div>
+        </a>
+      </div>
+
+      <div class="manifesto-cell">
+        <p class="manifesto-text">Notícias sobre o Rio e o mundo pela ótica de uma esquerda não identitária.</p>
+      </div>
+
+      <div class="meta-header-cell">
+        <span class="edition-badge" id="edition-date">EDIÇÃO DIGITAL</span>
+        <span class="opinion-counter" id="opinion-counter">NOSSA OPINIÃO • 75 TEXTOS</span>
+      </div>
+    </div>
+
+    <!-- Navegação Principal Bauhaus -->
+    <nav class="primary-nav" aria-label="Navegação Principal">
+      <button type="button" class="nav-btn is-active" data-filter-type="all" data-filter-value="todos">
+        <span class="geo-icon geo-grid" aria-hidden="true"></span>
+        <span>TODOS</span>
+      </button>
+      <button type="button" class="nav-btn" data-filter-type="format" data-filter-value="Opinião">
+        <span class="geo-icon geo-triangle" aria-hidden="true"></span>
+        <span>NOSSA OPINIÃO</span>
+      </button>
+      <button type="button" class="nav-btn" data-filter-type="format" data-filter-value="Podcast">
+        <span class="geo-icon geo-circle" aria-hidden="true"></span>
+        <span>PODCASTS</span>
+      </button>
+      <button type="button" class="nav-btn" data-filter-type="format" data-filter-value="Entrevista">
+        <span class="geo-icon geo-circle-outline" aria-hidden="true"></span>
+        <span>ENTREVISTAS</span>
+      </button>
+      <button type="button" class="nav-btn" data-filter-type="tag" data-filter-value="em-voga">
+        <span class="geo-icon geo-square" aria-hidden="true"></span>
+        <span>EM VOGA</span>
+      </button>
+      <button type="button" class="nav-btn nav-btn--accent" data-filter-type="tag" data-filter-value="ultimas">
+        <span class="pulse-dot" aria-hidden="true"></span>
+        <span>ÚLTIMAS ATUALIZAÇÕES</span>
+      </button>
+    </nav>
+  </header>
+
+  <main id="conteudo-principal" class="main-shell">
+    <!-- VISÃO HOME -->
+    <div id="home-view">
+      <!-- Dobra Principal Assimétrica (Proposta 1: Grade Construtiva Clássica) -->
+      <section class="hero-construct" aria-label="Destaques Principais">
+        <!-- Coluna Esquerda: Manchete de Capa -->
+        <article class="hero-lead" id="hero-lead">
+          <!-- Renderizado via JS -->
+        </article>
+
+        <!-- Coluna Central: Nossa Opinião & Em Voga -->
+        <div class="hero-middle">
+          <section class="hero-opinion-box" id="hero-opinion-box" aria-label="Nossa Opinião">
+            <!-- Renderizado via JS -->
+          </section>
+          <section class="hero-rio-box" id="hero-rio-box" aria-label="Destaque Rio">
+            <!-- Renderizado via JS -->
+          </section>
+        </div>
+
+        <!-- Coluna Direita: Últimas Atualizações Numeradas (01, 02, 03) -->
+        <aside class="hero-latest" aria-label="Últimas Atualizações">
+          <div class="section-bar section-bar--beige">
+            <h2 class="section-bar__title">ÚLTIMAS ATUALIZAÇÕES</h2>
+            <span class="section-bar__code">AO VIVO</span>
+          </div>
+          <ol class="latest-numbered-list" id="latest-numbered-list">
+            <!-- Renderizado via JS -->
+          </ol>
+        </aside>
+      </section>
+
+      <!-- Barra de Filtros Modulares + Busca -->
+      <section class="filter-strip" aria-label="Filtros por editoria e busca">
+        <div class="editoria-tabs" role="tablist" aria-label="Filtrar por editoria">
+          <button type="button" class="tab-chip is-selected" data-editoria="Todas">TODAS AS EDITORIAS</button>
+          <button type="button" class="tab-chip" data-editoria="Rio">RIO</button>
+          <button type="button" class="tab-chip" data-editoria="Brasil">BRASIL</button>
+          <button type="button" class="tab-chip" data-editoria="Mundo">MUNDO</button>
+          <button type="button" class="tab-chip" data-editoria="Economia">ECONOMIA</button>
+        </div>
+
+        <div class="search-box">
+          <label for="search-input" class="sr-only">Buscar matérias</label>
+          <input type="search" id="search-input" class="search-input" placeholder="BUSCAR POR TÍTULO OU ASSUNTO..." autocomplete="off">
+          <button type="button" id="clear-filters-btn" class="clear-btn" hidden>LIMPAR FILTROS</button>
+        </div>
+      </section>
+
+      <!-- Status do Feed -->
+      <div class="feed-status-bar">
+        <span id="feed-status-text">EXIBINDO TODAS AS PUBLICAÇÕES</span>
+        <div class="legend-formats" aria-label="Legenda de formatos">
+          <span><i class="sym-sq"></i> NOTÍCIA</span>
+          <span><i class="sym-tr"></i> OPINIÃO</span>
+          <span><i class="sym-ci"></i> PODCAST / ENTREVISTA</span>
+        </div>
+      </div>
+
+      <!-- Grade Modular de Publicações (Web Components) -->
+      <section class="modular-feed" id="modular-feed" aria-label="Feed de Notícias e Análises">
+        <!-- Renderizado via Web Components <rm-card> -->
+      </section>
+
+      <!-- Paginação / Carregar Mais -->
+      <div class="feed-footer" id="feed-footer">
+        <button type="button" id="load-more-btn" class="load-more-btn">CARREGAR MAIS PUBLICAÇÕES</button>
+      </div>
+    </div>
+
+    <!-- VISÃO INTERNA DE LEITURA (Proposta 5 integrada) -->
+    <article id="article-view" class="article-view" hidden>
+      <div class="article-toolbar">
+        <button type="button" id="back-to-home-btn" class="back-btn">← VOLTAR PARA A GRADE</button>
+        <div class="article-toolbar__meta" id="article-toolbar-meta"></div>
+      </div>
+
+      <div class="article-layout">
+        <div class="article-main-col">
+          <header class="article-header" id="article-header"></header>
+          <div class="article-body" id="article-body"></div>
+        </div>
+
+        <aside class="article-side-col" aria-label="Relacionadas">
+          <div class="section-bar section-bar--green">
+            <h2 class="section-bar__title">LEIA TAMBÉM</h2>
+            <span class="section-bar__code">RIO MUNDO</span>
+          </div>
+          <div id="related-articles-list" class="related-list"></div>
+        </aside>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-col footer-col--brand">
+        <strong>RIO MUNDO</strong>
+        <p>Jornalismo, análise política e economia com rigor editorial.</p>
+      </div>
+      <div class="footer-col">
+        <span class="footer-label">EDITORIAS</span>
+        <div class="footer-links">
+          <a href="#/" data-footer-ed="Rio">Rio</a>
+          <a href="#/" data-footer-ed="Brasil">Brasil</a>
+          <a href="#/" data-footer-ed="Mundo">Mundo</a>
+          <a href="#/" data-footer-ed="Economia">Economia</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <span class="footer-label">FORMATOS</span>
+        <div class="footer-links">
+          <a href="#/" data-footer-fmt="Opinião">Nossa Opinião</a>
+          <a href="#/" data-footer-fmt="Podcast">Podcasts</a>
+          <a href="#/" data-footer-fmt="Entrevista">Entrevistas</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
