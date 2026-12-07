@@ -7,7 +7,7 @@
   <meta name="description" content="Rio Mundo — Notícias sobre o Rio e o mundo pela ótica de uma esquerda não identitária.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=IBM+Plex+Mono:wght@500;600&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=IBM+Plex+Mono:wght@500;600;700&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Oswald:wght@600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/bauhaus.css">
 </head>
 <body>
@@ -18,31 +18,41 @@
     <div class="reading-progress__bar" id="reading-progress-bar"></div>
   </div>
 
-  <!-- Cabeçalho Construtivo -->
+  <!-- Cabeçalho Monumental Bauhaus -->
   <header class="site-header">
-    <div class="header-top">
-      <div class="brand-cell">
-        <a href="#/" class="brand-link" data-route="home" aria-label="Rio Mundo — Página Inicial">
-          <svg class="brand-mark" width="40" height="40" viewBox="0 0 40 40" fill="none" aria-hidden="true">
-            <rect x="1" y="1" width="38" height="38" fill="#F4EFE6" stroke="#141815" stroke-width="2"/>
-            <rect x="1" y="1" width="19" height="19" fill="#234733"/>
-            <circle cx="29.5" cy="10.5" r="7" fill="#C9B48B" stroke="#141815" stroke-width="1.5"/>
-            <polygon points="1,39 20,20 20,39" fill="#7D9681"/>
-            <rect x="22" y="22" width="15" height="15" fill="#141815"/>
+    <div class="header-monumental">
+      <!-- Emblema Geométrico Esquerdo -->
+      <div class="header-emblem-cell" aria-hidden="true">
+        <svg class="bauhaus-emblem" viewBox="0 0 84 84" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="2" y="2" width="80" height="80" fill="#F4EFE6" stroke="#121513" stroke-width="3"/>
+          <rect x="2" y="2" width="40" height="44" fill="#234733" stroke="#121513" stroke-width="2.5"/>
+          <polygon points="42,2 82,2 82,46 42,24" fill="#7D9681" stroke="#121513" stroke-width="2.5"/>
+          <circle cx="22" cy="62" r="19" fill="#B5A47E" stroke="#121513" stroke-width="2.5"/>
+          <rect x="42" y="46" width="40" height="36" fill="#121513"/>
+        </svg>
+      </div>
+
+      <!-- Assinatura Central de Marca -->
+      <div class="header-center-brand">
+        <a href="#/" class="brand-lockup" data-route="home" aria-label="Rio Mundo — Página Inicial">
+          <svg class="bauhaus-emblem bauhaus-emblem--inline" viewBox="0 0 84 84" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <rect x="2" y="2" width="80" height="80" fill="#F4EFE6" stroke="#121513" stroke-width="3"/>
+            <rect x="2" y="2" width="40" height="44" fill="#234733" stroke="#121513" stroke-width="2.5"/>
+            <polygon points="42,2 82,2 82,46 42,24" fill="#7D9681" stroke="#121513" stroke-width="2.5"/>
+            <circle cx="22" cy="62" r="19" fill="#B5A47E" stroke="#121513" stroke-width="2.5"/>
+            <rect x="42" y="46" width="40" height="36" fill="#121513"/>
           </svg>
-          <div class="brand-text">
+          <div class="brand-copy">
             <span class="brand-title">RIO MUNDO</span>
-            <span class="brand-tagline">Uma nova visão do Brasil</span>
+            <span class="brand-tagline">UMA NOVA VISÃO DO BRASIL</span>
           </div>
         </a>
       </div>
 
-      <div class="manifesto-cell">
-        <p class="manifesto-text">Notícias sobre o Rio e o mundo pela ótica de uma esquerda não identitária.</p>
-      </div>
-
-      <div class="meta-header-cell">
-        <span class="edition-badge" id="edition-date">EDIÇÃO DIGITAL</span>
+      <!-- Manifesto / Edição à Direita -->
+      <div class="header-manifesto-cell">
+        <span class="manifesto-kicker" id="edition-date">EDIÇÃO DIGITAL</span>
+        <p class="manifesto-line">Notícias sobre o Rio e o mundo pela ótica de uma esquerda não identitária.</p>
         <span class="opinion-counter" id="opinion-counter">ACERVO EDITORIAL</span>
       </div>
     </div>
@@ -69,7 +79,7 @@
         <span class="geo-icon geo-square" aria-hidden="true"></span>
         <span>EM VOGA</span>
       </button>
-      <button type="button" class="nav-btn nav-btn--accent" data-filter-type="tag" data-filter-value="ultimas">
+      <button type="button" class="nav-btn nav-btn--dark" data-filter-type="tag" data-filter-value="ultimas">
         <span class="pulse-dot" aria-hidden="true"></span>
         <span>ÚLTIMAS ATUALIZAÇÕES</span>
       </button>
@@ -79,32 +89,29 @@
   <main id="conteudo-principal" class="main-shell">
     <!-- VISÃO HOME -->
     <div id="home-view">
-      <!-- Dobra Principal Assimétrica -->
-      <section class="hero-construct" aria-label="Destaques Principais">
-        <!-- Coluna Esquerda: Manchete de Capa -->
-        <article class="hero-lead" id="hero-lead">
+      <!-- Dobra Principal Assimétrica de Cartaz (Igual à referência visual) -->
+      <section class="poster-hero" aria-label="Destaques Principais">
+        <!-- Coluna 1 (Esquerda, larga): Composição Diagonal + Manchete Condensada -->
+        <article class="poster-lead" id="hero-lead">
           <!-- Renderizado via JS -->
         </article>
 
-        <!-- Coluna Central: Nossa Opinião & Destaque Rio -->
-        <div class="hero-middle">
-          <section class="hero-opinion-box" id="hero-opinion-box" aria-label="Nossa Opinião">
-            <!-- Renderizado via JS -->
-          </section>
-          <section class="hero-rio-box" id="hero-rio-box" aria-label="Destaque Rio">
-            <!-- Renderizado via JS -->
-          </section>
+        <!-- Coluna 2 (Centro): Matriz 2x2 de Cards Geométricos (Rio, Opinião, Análise, Podcast) -->
+        <div class="poster-matrix" id="poster-matrix" aria-label="Destaques por Formato e Editoria">
+          <!-- Renderizado via JS -->
         </div>
 
-        <!-- Coluna Direita: Últimas Atualizações Numeradas (01, 02, 03) -->
-        <aside class="hero-latest" aria-label="Últimas Atualizações">
-          <div class="section-bar section-bar--beige">
-            <h2 class="section-bar__title">ÚLTIMAS ATUALIZAÇÕES</h2>
-            <span class="section-bar__code">AO VIVO</span>
+        <!-- Coluna 3 (Direita): Últimas Atualizações (01, 02, 03) + Bloco Escuro de Opinião -->
+        <aside class="poster-sidebar" aria-label="Últimas Atualizações e Opinião">
+          <div class="sidebar-top-bar">
+            <h2>ÚLTIMAS ATUALIZAÇÕES</h2>
           </div>
           <ol class="latest-numbered-list" id="latest-numbered-list">
             <!-- Renderizado via JS -->
           </ol>
+          <div class="sidebar-opinion-spotlight" id="sidebar-opinion-spotlight">
+            <!-- Renderizado via JS -->
+          </div>
         </aside>
       </section>
 
@@ -149,7 +156,7 @@
     <!-- VISÃO INTERNA DE LEITURA -->
     <article id="article-view" class="article-view" hidden>
       <div class="article-toolbar">
-        <button type="button" id="back-to-home-btn" class="back-btn">← VOLTAR PARA A GRADE</button>
+        <button type="button" id="back-to-home-btn" class="back-btn">← VOLTAR PARA A CAPA</button>
         <div class="article-toolbar__meta" id="article-toolbar-meta"></div>
       </div>
 
@@ -160,9 +167,8 @@
         </div>
 
         <aside class="article-side-col" aria-label="Relacionadas">
-          <div class="section-bar section-bar--green">
-            <h2 class="section-bar__title">LEIA TAMBÉM</h2>
-            <span class="section-bar__code">RIO MUNDO</span>
+          <div class="sidebar-top-bar">
+            <h2>LEIA TAMBÉM</h2>
           </div>
           <div id="related-articles-list" class="related-list"></div>
         </aside>
@@ -174,7 +180,7 @@
     <div class="footer-grid">
       <div class="footer-col footer-col--brand">
         <strong>RIO MUNDO</strong>
-        <p>Jornalismo, análise política e economia com rigor editorial.</p>
+        <p>Notícias sobre o Rio e o mundo pela ótica de uma esquerda não identitária.</p>
       </div>
       <div class="footer-col">
         <span class="footer-label">EDITORIAS</span>

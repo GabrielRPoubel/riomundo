@@ -1,9 +1,11 @@
 /**
- * RIO MUNDO — Arquitetura Modular Bauhaus V2 (Refinada)
- * - Grade modular sem buracos (calcula spans completos de 3 colunas por linha)
- * - Superfícies harmonizadas (papel, creme e selos semânticos)
- * - Ilustrações geométricas Bauhaus SVG por editoria/tema
- * - Contadores dinâmicos alinhados ao acervo real
+ * RIO MUNDO — Arquitetura Bauhaus Monumental V3
+ * - Cabeçalho monumental com emblema geométrico duplo e tipografia condensada de cartaz
+ * - Dobra principal em 3 colunas assimétricas:
+ *   1. Capa com composição diagonal construtivista + manchete condensada
+ *   2. Matriz 2x2 de cards geométricos (círculo cortado, triângulo recortado, diagonal, círculos concêntricos)
+ *   3. Últimas atualizações numeradas (01, 02, 03) + bloco escuro de opinião
+ * - Feed modular sem lacunas + leitura interna com barra de progresso
  */
 
 function sanitizeText(raw) {
@@ -36,59 +38,82 @@ function getFormatSymbol(formato) {
   return '<span class="sym-sq" aria-hidden="true"></span>';
 }
 
-// Gerador de composições geométricas Bauhaus SVG por editoria e formato
-function getBauhausArtworkSVG(editoria = 'Brasil', formato = 'Notícia', compact = false) {
-  const viewBox = compact ? '0 0 320 180' : '0 0 640 220';
-
-  if (editoria === 'Rio') {
-    return `
-      <svg viewBox="${viewBox}" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-        <rect width="100%" height="100%" fill="#E5D9C3"/>
-        <circle cx="${compact ? 245 : 510}" cy="${compact ? 52 : 68}" r="${compact ? 26 : 36}" fill="#D4C2A1" stroke="#141815" stroke-width="2"/>
-        <polygon points="${compact ? '20,180 110,48 200,180' : '50,220 210,45 370,220'}" fill="#234733" stroke="#141815" stroke-width="2"/>
-        <polygon points="${compact ? '125,180 205,78 285,180' : '260,220 390,82 520,220'}" fill="#7D9681" stroke="#141815" stroke-width="2"/>
-        <rect x="0" y="${compact ? 148 : 178}" width="100%" height="${compact ? 32 : 42}" fill="#141815"/>
-        <line x1="0" y1="${compact ? 162 : 196}" x2="100%" y2="${compact ? 162 : 196}" stroke="#F4EFE6" stroke-width="2" stroke-dasharray="14 10"/>
-      </svg>
-    `;
-  }
-
-  if (editoria === 'Mundo') {
-    return `
-      <svg viewBox="${viewBox}" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-        <rect width="100%" height="100%" fill="#FAF7F1"/>
-        <rect x="${compact ? 24 : 60}" y="${compact ? 22 : 28}" width="${compact ? 136 : 164}" height="${compact ? 136 : 164}" fill="#7D9681" stroke="#141815" stroke-width="2"/>
-        <circle cx="${compact ? 185 : 350}" cy="${compact ? 90 : 110}" r="${compact ? 58 : 76}" fill="#E5D9C3" stroke="#141815" stroke-width="2"/>
-        <ellipse cx="${compact ? 185 : 350}" cy="${compact ? 90 : 110}" rx="${compact ? 26 : 34}" ry="${compact ? 58 : 76}" stroke="#141815" stroke-width="2"/>
-        <line x1="${compact ? 127 : 274}" y1="${compact ? 90 : 110}" x2="${compact ? 243 : 426}" y2="${compact ? 90 : 110}" stroke="#141815" stroke-width="2"/>
-        <rect x="${compact ? 250 : 475}" y="${compact ? 35 : 42}" width="${compact ? 42 : 95}" height="${compact ? 110 : 136}" fill="#234733" stroke="#141815" stroke-width="2"/>
-      </svg>
-    `;
-  }
-
-  if (editoria === 'Economia') {
-    return `
-      <svg viewBox="${viewBox}" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-        <rect width="100%" height="100%" fill="#E5D9C3"/>
-        <rect x="${compact ? 26 : 65}" y="${compact ? 96 : 118}" width="${compact ? 44 : 88}" height="${compact ? 64 : 82}" fill="#7D9681" stroke="#141815" stroke-width="2"/>
-        <rect x="${compact ? 84 : 175}" y="${compact ? 68 : 82}" width="${compact ? 44 : 88}" height="${compact ? 92 : 118}" fill="#234733" stroke="#141815" stroke-width="2"/>
-        <rect x="${compact ? 142 : 285}" y="${compact ? 38 : 44}" width="${compact ? 44 : 88}" height="${compact ? 122 : 156}" fill="#141815"/>
-        <circle cx="${compact ? 248 : 495}" cy="${compact ? 74 : 92}" r="${compact ? 36 : 52}" fill="#FAF7F1" stroke="#141815" stroke-width="2"/>
-        <line x1="${compact ? 20 : 45}" y1="${compact ? 160 : 200}" x2="${compact ? 300 : 595}" y2="${compact ? 160 : 200}" stroke="#141815" stroke-width="2.5"/>
-      </svg>
-    `;
-  }
-
-  // Padrão Brasil / Arquitetura Nacional
+// Arte Construtivista Diagonal Monumental (Capa Principal & Artigos)
+function getDiagonalPosterSVG() {
   return `
-    <svg viewBox="${viewBox}" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-      <rect width="100%" height="100%" fill="#E5D9C3"/>
-      <rect x="${compact ? 22 : 48}" y="${compact ? 22 : 28}" width="${compact ? 110 : 185}" height="${compact ? 136 : 164}" fill="#234733" stroke="#141815" stroke-width="2"/>
-      <polygon points="${compact ? '132,158 215,22 215,158' : '233,192 405,28 405,192'}" fill="#7D9681" stroke="#141815" stroke-width="2"/>
-      <circle cx="${compact ? 256 : 505}" cy="${compact ? 68 : 84}" r="${compact ? 34 : 48}" fill="#FAF7F1" stroke="#141815" stroke-width="2"/>
-      <rect x="${compact ? 222 : 430}" y="${compact ? 116 : 146}" width="${compact ? 72 : 155}" height="${compact ? 42 : 46}" fill="#141815"/>
+    <svg viewBox="0 0 640 310" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <rect width="640" height="310" fill="#FAF7F0"/>
+      <!-- Faixa diagonal verde-floresta -->
+      <polygon points="0,0 135,0 385,310 185,310 0,95" fill="#244834"/>
+      <!-- Bloco verde vertical esquerdo -->
+      <rect x="0" y="75" width="95" height="235" fill="#244834"/>
+      <!-- Diagonal cruzada verde-sálvia -->
+      <polygon points="395,0 485,0 245,310 140,310" fill="#738C77"/>
+      <!-- Feixe bege/areia superior -->
+      <polygon points="155,0 285,0 445,175 375,230" fill="#C5B38D"/>
+      <!-- Feixe preto construtivista -->
+      <polygon points="575,0 640,0 415,245 365,205" fill="#121513"/>
+      <!-- Bloco maciço preto inferior direito -->
+      <polygon points="415,170 640,170 640,310 315,310" fill="#121513"/>
+      <!-- Triângulo bege recortado -->
+      <polygon points="555,95 640,95 640,170 490,170" fill="#E4D8C1"/>
+      <!-- Detalhe geométrico sálvia na base -->
+      <polygon points="345,235 425,310 315,310" fill="#738C77"/>
+      <!-- Filetes estruturais -->
+      <line x1="0" y1="310" x2="640" y2="310" stroke="#121513" stroke-width="3"/>
     </svg>
   `;
+}
+
+// Símbolos Geométricos Bauhaus dos 4 Cards da Matriz Central (Exatos como na referência)
+function getMatrixSymbolSVG(variant) {
+  if (variant === 0) {
+    // Círculo dividido por diagonal (Rio)
+    return `
+      <svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <circle cx="60" cy="60" r="46" fill="#E4D8C1" stroke="#121513" stroke-width="3"/>
+        <path d="M27 27 A46 46 0 0 1 93 93 Z" fill="#244834"/>
+        <line x1="16" y1="104" x2="104" y2="16" stroke="#121513" stroke-width="6"/>
+        <line x1="16" y1="104" x2="104" y2="16" stroke="#738C77" stroke-width="2"/>
+      </svg>
+    `;
+  }
+  if (variant === 1) {
+    // Triângulo vazado e forma geométrica angular (Opinião)
+    return `
+      <svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <polygon points="22,102 98,18 98,102" fill="#738C77" stroke="#121513" stroke-width="3"/>
+        <polygon points="22,18 68,52 22,52" fill="#E4D8C1" stroke="#121513" stroke-width="2.5"/>
+        <line x1="22" y1="102" x2="98" y2="18" stroke="#121513" stroke-width="4"/>
+      </svg>
+    `;
+  }
+  if (variant === 2) {
+    // Triângulo retângulo verde-sálvia cortado na diagonal (Análise)
+    return `
+      <svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <rect x="14" y="14" width="92" height="92" fill="#FAF7F0" stroke="#121513" stroke-width="2.5"/>
+        <polygon points="14,14 106,106 14,106" fill="#738C77" stroke="#121513" stroke-width="2.5"/>
+        <rect x="94" y="14" width="12" height="92" fill="#E4D8C1" stroke="#121513" stroke-width="2"/>
+      </svg>
+    `;
+  }
+  // Olho / Círculos concêntricos Bauhaus (Podcast / Entrevista)
+  return `
+    <svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <path d="M10 60 Q60 16 110 60 Q60 104 10 60 Z" fill="#E4D8C1" stroke="#121513" stroke-width="3"/>
+      <circle cx="60" cy="60" r="24" fill="#738C77" stroke="#121513" stroke-width="3"/>
+      <circle cx="60" cy="60" r="10" fill="#FAF7F0" stroke="#121513" stroke-width="2.5"/>
+    </svg>
+  `;
+}
+
+// Arte compacta para cards expandidos do feed
+function getFeedArtworkSVG(editoria = 'Brasil') {
+  if (editoria === 'Rio') return getMatrixSymbolSVG(0);
+  if (editoria === 'Mundo') return getMatrixSymbolSVG(3);
+  if (editoria === 'Economia') return getMatrixSymbolSVG(2);
+  return getMatrixSymbolSVG(1);
 }
 
 // Web Component <rm-card>
@@ -147,7 +172,7 @@ class RmCard extends HTMLElement {
           <div class="card-featured-split">
             ${mainContentHTML}
             <div class="card-art-frame">
-              ${getBauhausArtworkSVG(p.editoria, p.formato, true)}
+              ${getFeedArtworkSVG(p.editoria)}
             </div>
           </div>
         `
@@ -185,9 +210,9 @@ const elements = {
   homeView: document.getElementById('home-view'),
   articleView: document.getElementById('article-view'),
   heroLead: document.getElementById('hero-lead'),
-  heroOpinion: document.getElementById('hero-opinion-box'),
-  heroRio: document.getElementById('hero-rio-box'),
+  posterMatrix: document.getElementById('poster-matrix'),
   latestList: document.getElementById('latest-numbered-list'),
+  sidebarOpinion: document.getElementById('sidebar-opinion-spotlight'),
   modularFeed: document.getElementById('modular-feed'),
   feedStatus: document.getElementById('feed-status-text'),
   loadMoreBtn: document.getElementById('load-more-btn'),
@@ -222,7 +247,6 @@ async function init() {
     state.posts = [];
   }
 
-  // Atualiza contador dinâmico no cabeçalho
   const totalOpinion = state.posts.filter((p) => p.formato === 'Opinião').length;
   elements.opinionCounter.textContent = `${state.posts.length} PUBLICAÇÕES • ${totalOpinion} OPINIÕES`;
 
@@ -235,72 +259,88 @@ async function init() {
 function renderHero() {
   if (!state.posts.length) return;
 
+  // 1. Capa Principal (Coluna Esquerda)
   const lead = state.posts.find((p) => p.featured) || state.posts[0];
-  const opinion = state.posts.find((p) => p.formato === 'Opinião' && p.id !== lead.id) || state.posts[1];
-  const rioPick = state.posts.find((p) => p.editoria === 'Rio' && p.id !== lead.id) || state.posts[2];
-  const latestItems = state.posts.filter((p) => p.ultimas).slice(0, 3);
-
   const leadMins = computeReadingMinutes(lead.content);
 
   elements.heroLead.innerHTML = `
-    <div>
-      <div class="hero-lead__banner">
-        <div class="hero-lead__kicker">
-          <span>${escapeHTML(lead.formato)} — DESTAQUE</span>
-          <span>•</span>
-          <span>${escapeHTML(lead.editoria)}</span>
-        </div>
-        <h1 class="hero-lead__title">
+    <div class="poster-lead__art-box">
+      <span class="poster-lead__badge-overlay">EDITORIAL • ${escapeHTML(lead.editoria)}</span>
+      ${getDiagonalPosterSVG()}
+    </div>
+    <div class="poster-lead__content">
+      <div>
+        <h1 class="poster-lead__title">
           <a href="#/artigo/${encodeURIComponent(lead.id)}" data-open-article="${escapeHTML(lead.id)}">
             ${escapeHTML(lead.title)}
           </a>
         </h1>
+        <div style="margin-top: 0.75rem;">
+          <span class="poster-lead__kicker-bar">${escapeHTML(lead.formato)} • ${String(leadMins).padStart(2, '0')} MIN DE LEITURA</span>
+        </div>
+        <p class="poster-lead__excerpt" style="margin-top: 0.75rem;">${escapeHTML(lead.excerpt)}</p>
       </div>
-      <div class="hero-lead__artwork">
-        ${getBauhausArtworkSVG(lead.editoria, lead.formato, false)}
-      </div>
-    </div>
-    <div class="hero-lead__body">
-      <p class="hero-lead__excerpt">${escapeHTML(lead.excerpt)}</p>
-      <div class="hero-lead__footer">
-        <span class="meta-line">${escapeHTML(lead.author)} • ${escapeHTML(lead.date)} • ${String(leadMins).padStart(2, '0')} MIN</span>
-        <a href="#/artigo/${encodeURIComponent(lead.id)}" class="cta-read" data-open-article="${escapeHTML(lead.id)}">LER MATÉRIA →</a>
+
+      <div class="poster-lead__footer">
+        <span class="meta-mono">${escapeHTML(lead.author)} • ${escapeHTML(lead.date)}</span>
+        <a href="#/artigo/${encodeURIComponent(lead.id)}" class="cta-solid-dark" data-open-article="${escapeHTML(lead.id)}">LER MATÉRIA</a>
       </div>
     </div>
   `;
 
-  if (opinion) {
-    const opMins = computeReadingMinutes(opinion.content);
-    elements.heroOpinion.innerHTML = `
-      <div>
-        <span class="mini-section-tag">${getFormatSymbol('Opinião')} NOSSA OPINIÃO</span>
-        <h2 class="middle-headline">
-          <a href="#/artigo/${encodeURIComponent(opinion.id)}" data-open-article="${escapeHTML(opinion.id)}">
-            ${escapeHTML(opinion.title)}
-          </a>
-        </h2>
-        <p class="middle-excerpt">${escapeHTML(opinion.excerpt)}</p>
-      </div>
-      <span class="meta-line">${escapeHTML(opinion.date)} • ${String(opMins).padStart(2, '0')} MIN</span>
-    `;
-  }
+  // 2. Matriz 2x2 Central (Rio, Opinião, Análise/Economia, Podcast/Entrevista)
+  const usedIds = new Set([lead.id]);
+  const pickUnique = (predicate) => {
+    const found = state.posts.find((p) => !usedIds.has(p.id) && predicate(p)) || state.posts.find((p) => !usedIds.has(p.id)) || state.posts[0];
+    usedIds.add(found.id);
+    return found;
+  };
 
-  if (rioPick) {
-    const rioMins = computeReadingMinutes(rioPick.content);
-    elements.heroRio.innerHTML = `
-      <div>
-        <span class="mini-section-tag">${getFormatSymbol(rioPick.formato)} EM FOCO • ${escapeHTML(rioPick.editoria)}</span>
-        <h2 class="middle-headline">
-          <a href="#/artigo/${encodeURIComponent(rioPick.id)}" data-open-article="${escapeHTML(rioPick.id)}">
-            ${escapeHTML(rioPick.title)}
-          </a>
-        </h2>
-        <p class="middle-excerpt">${escapeHTML(rioPick.excerpt)}</p>
-      </div>
-      <span class="meta-line">${escapeHTML(rioPick.date)} • ${String(rioMins).padStart(2, '0')} MIN</span>
-    `;
-  }
+  const cardRio = pickUnique((p) => p.editoria === 'Rio');
+  const cardOpinion1 = pickUnique((p) => p.formato === 'Opinião');
+  const cardOpinion2 = pickUnique((p) => p.editoria === 'Economia' || p.formato === 'Opinião');
+  const cardPodcast = pickUnique((p) => p.formato === 'Podcast' || p.formato === 'Entrevista');
 
+  const matrixConfigs = [
+    { post: cardRio, label: cardRio.editoria, variant: 0, styleClass: '' },
+    { post: cardOpinion1, label: 'OPINIÃO', variant: 1, styleClass: 'matrix-card--opinion' },
+    { post: cardOpinion2, label: cardOpinion2.editoria, variant: 2, styleClass: 'matrix-card--opinion' },
+    { post: cardPodcast, label: cardPodcast.formato, variant: 3, styleClass: 'matrix-card--podcast' }
+  ];
+
+  elements.posterMatrix.innerHTML = matrixConfigs
+    .map(({ post, label, variant, styleClass }) => {
+      const mins = computeReadingMinutes(post.content);
+      return `
+        <article class="matrix-card ${styleClass}">
+          <div>
+            <div class="matrix-card__head">
+              <span>${escapeHTML(label)}</span>
+              <span>${String(mins).padStart(2, '0')}M</span>
+            </div>
+            <div class="matrix-card__symbol">
+              ${getMatrixSymbolSVG(variant)}
+            </div>
+            <div class="matrix-card__body">
+              <h2 class="matrix-card__title">
+                <a href="#/artigo/${encodeURIComponent(post.id)}" data-open-article="${escapeHTML(post.id)}">
+                  ${escapeHTML(post.title)}
+                </a>
+              </h2>
+              <span class="matrix-card__meta">${escapeHTML(post.date)}</span>
+            </div>
+          </div>
+          <div class="matrix-card__foot">
+            <span>${escapeHTML(post.formato)}</span>
+            <span>${escapeHTML(post.editoria)}</span>
+          </div>
+        </article>
+      `;
+    })
+    .join('');
+
+  // 3. Coluna Direita: Últimas Atualizações (01, 02, 03) + Bloco Escuro de Opinião
+  const latestItems = state.posts.filter((p) => p.ultimas).slice(0, 3);
   elements.latestList.innerHTML = latestItems
     .map((item, idx) => {
       const num = String(idx + 1).padStart(2, '0');
@@ -314,12 +354,34 @@ function renderHero() {
                 ${escapeHTML(item.title)}
               </a>
             </h3>
-            <span class="meta-line">${escapeHTML(item.editoria)} • ${String(mins).padStart(2, '0')} MIN</span>
+            <span class="meta-mono">${escapeHTML(item.date)} • ${String(mins).padStart(2, '0')} MIN</span>
           </div>
         </li>
       `;
     })
     .join('');
+
+  const spotlightPost =
+    state.posts.find((p) => !usedIds.has(p.id) && (p.formato === 'Opinião' || p.formato === 'Entrevista')) ||
+    state.posts[state.posts.length - 1];
+
+  if (spotlightPost) {
+    elements.sidebarOpinion.innerHTML = `
+      <div class="sidebar-opinion-spotlight__bar">NOSSA OPINIÃO</div>
+      <div class="sidebar-opinion-spotlight__body">
+        <h3 class="sidebar-opinion-spotlight__title">
+          <a href="#/artigo/${encodeURIComponent(spotlightPost.id)}" data-open-article="${escapeHTML(spotlightPost.id)}">
+            ${escapeHTML(spotlightPost.title)}
+          </a>
+        </h3>
+        <span class="meta-mono">${escapeHTML(spotlightPost.author)} • ${escapeHTML(spotlightPost.date)}</span>
+      </div>
+      <div class="sidebar-opinion-spotlight__foot">
+        <span>${escapeHTML(spotlightPost.formato)}</span>
+        <span>${escapeHTML(spotlightPost.editoria)}</span>
+      </div>
+    `;
+  }
 }
 
 function getFilteredPosts() {
@@ -343,7 +405,6 @@ function getFilteredPosts() {
   });
 }
 
-// Calcula layout fechado em blocos de 3 colunas (evita lacunas e ajusta borda direita)
 function computeBalancedGridItems(posts) {
   const layoutItems = [];
   let colCursor = 0;
@@ -353,9 +414,6 @@ function computeBalancedGridItems(posts) {
     const remainingSlotsInRow = 3 - colCursor;
     const isLastItem = i === posts.length - 1;
 
-    // Decide se o item deve ocupar 2 colunas:
-    // - Primeiro item ou artigos de opinião/destaque quando houver espaço na linha
-    // - Ou para fechar uma linha que ficaria com 1 espaço sobrando no final
     let desiredSpan = i === 0 || post.formato === 'Opinião' ? 2 : 1;
 
     if (desiredSpan === 2 && remainingSlotsInRow < 2) {
@@ -425,14 +483,14 @@ function openArticle(id) {
   elements.articleToolbarMeta.textContent = `${post.formato} • ${post.editoria} • ${String(mins).padStart(2, '0')} MIN DE LEITURA`;
 
   elements.articleHeader.innerHTML = `
-    <span class="mini-section-tag">${getFormatSymbol(post.formato)} ${escapeHTML(post.formato)} • ${escapeHTML(post.editoria)}</span>
+    <span class="poster-lead__kicker-bar">${escapeHTML(post.formato)} • ${escapeHTML(post.editoria)}</span>
     <h1>${escapeHTML(post.title)}</h1>
     <p class="article-lead-summary">${escapeHTML(post.excerpt)}</p>
-    <div class="meta-line">POR ${escapeHTML(post.author)} • PUBLICADO EM ${escapeHTML(post.date)}</div>
+    <div class="meta-mono">POR ${escapeHTML(post.author)} • PUBLICADO EM ${escapeHTML(post.date)}</div>
   `;
 
   const bodyHtml =
-    `<div class="article-artwork">${getBauhausArtworkSVG(post.editoria, post.formato, false)}</div>` +
+    `<div class="article-artwork">${getDiagonalPosterSVG()}</div>` +
     post.content
       .map((paragraph, index) => {
         let block = `<p>${escapeHTML(paragraph)}</p>`;
@@ -459,7 +517,7 @@ function openArticle(id) {
             ${escapeHTML(rel.title)}
           </a>
         </h3>
-        <span class="meta-line">${escapeHTML(rel.date)}</span>
+        <span class="meta-mono">${escapeHTML(rel.date)}</span>
       </div>
     `
     )
