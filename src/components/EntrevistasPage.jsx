@@ -59,7 +59,7 @@ export default function EntrevistasPage() {
                   nomes que ajudam a pensar o presente e o futuro do Rio e do Brasil.
                 </p>
                 <a className="read-button" href="#top">
-                  ← Voltar para a capa
+                  ← Voltar para a página inicial
                 </a>
               </div>
             </div>

@@ -10,9 +10,9 @@ quote: A cultura de prevenção e a infraestrutura urbana precisam acompanhar ev
 readTime: 1 min de leitura
 format: Hardnews
 desk: Brasil
-cover: /uploads/ciclone-extratropical-sao-paulo-ventania-arvores.png
+cover: /uploads/ciclone-extratropical-sao-paulo-ventania-arvores.jpg
 coverAlt: Ciclone extratropical provoca ventania e deixa mais de 720 mil sem luz em São Paulo
-caption: Arte editorial RioMundo
+caption: "Foto: Thomas Dwyer / Wikimedia Commons / (CC BY 2.0)"
 ---
 
 Um ciclone extratropical em deslocamento pelo Sul do país atingiu com força a faixa leste paulista nesta segunda-feira (7), provocando rajadas de vento que superaram 76 km/h e chuvas volumosas superiores a 150 milímetros em diversos municípios. De acordo com balanço oficial divulgado pela Agência Brasil, a instabilidade climática resultou em 184 quedas de árvores, sete desabamentos e ao menos uma inundação na Região Metropolitana de São Paulo.

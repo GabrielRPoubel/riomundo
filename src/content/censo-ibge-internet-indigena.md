@@ -10,9 +10,9 @@ quote: A expansão da conectividade em áreas originárias é um desafio estrutu
 readTime: 1 min de leitura
 format: Hardnews
 desk: Brasil
-cover: /uploads/censo-ibge-internet-indigena.png
+cover: /uploads/censo-ibge-internet-indigena.jpg
 coverAlt: Censo 2022 do IBGE revela que uma em cada três localidades indígenas tem acesso à internet
-caption: Arte editorial RioMundo
+caption: "Foto: DPU - Defensoria Pública da União / Wikimedia Commons / (CC0)"
 ---
 
 O Instituto Brasileiro de Geografia e Estatística (IBGE) divulgou nesta segunda-feira (7) um suplemento inédito do Censo 2022 que detalha as condições de infraestrutura, telecomunicação e serviços em 8.579 localidades indígenas espalhadas por todo o país.

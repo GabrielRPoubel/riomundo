@@ -33,7 +33,7 @@ export default function CategoryPage({ slug }) {
                   últimas atualizações da redação.
                 </p>
                 <a className="read-button" href="#top">
-                  ← Voltar para a capa
+                  ← Voltar para a página inicial
                 </a>
               </div>
             </div>

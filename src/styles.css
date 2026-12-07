@@ -438,7 +438,7 @@ a {
 
 .hero-art {
   position: relative;
-  aspect-ratio: 2.38 / 1;
+  aspect-ratio: 16 / 9;
   overflow: hidden;
   background: var(--sand);
   border-bottom: 2px solid var(--ink);
@@ -455,7 +455,7 @@ a {
 
 .hero-cover {
   object-fit: cover;
-  object-position: center;
+  object-position: center 25%;
 }
 
 .panel-empty {
@@ -722,7 +722,7 @@ a {
 }
 
 .card-art {
-  aspect-ratio: 1.18 / 1;
+  aspect-ratio: 16 / 9;
   margin: 10px 0 12px;
   overflow: hidden;
   background: var(--paper);
@@ -735,7 +735,8 @@ a {
 }
 
 .card-cover {
-  object-fit: contain;
+  object-fit: cover;
+  object-position: center 25%;
 }
 
 .card:hover .card-art svg,
@@ -1025,10 +1026,16 @@ a {
   border: 1px solid var(--ink);
 }
 
+.article-cover-frame {
+  aspect-ratio: 16 / 9;
+}
+
 .article-cover-frame img {
   display: block;
   width: 100%;
-  height: auto;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 25%;
 }
 
 .article-cover-frame.is-contained {
@@ -3346,11 +3353,11 @@ a {
   }
 
   .hero-art {
-    aspect-ratio: 16 / 10;
+    aspect-ratio: 16 / 9;
   }
 
   .card-art {
-    aspect-ratio: 16 / 10;
+    aspect-ratio: 16 / 9;
   }
 
   .card-title,
