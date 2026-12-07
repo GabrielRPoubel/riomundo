@@ -64,6 +64,9 @@ export default function CategoryPage({ slug }) {
                     )}
                   </div>
                   <h2 className="card-title">{item.title}</h2>
+                  {(item.excerpt || item.lead) && (
+                    <p className="card-excerpt">{item.excerpt || item.lead}</p>
+                  )}
                   <p className="card-meta">
                     Por {item.author}
                     <br />

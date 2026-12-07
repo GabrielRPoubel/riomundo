@@ -9,7 +9,8 @@ import { MediaProvider, useMedia } from './context/MediaContext.jsx'
 import { cards, heroArticle, opinions, updates } from './data.js'
 import { assetUrl } from './utils/assets.js'
 
-function SectionCard({ id, label, Art, cover, coverBg, title, author, date, format, desk }) {
+function SectionCard({ id, label, Art, cover, coverBg, title, excerpt, lead, author, date, format, desk }) {
+  const snippet = excerpt || lead
   return (
     <article className="card" id={id}>
       <div className="card-head">
@@ -25,6 +26,7 @@ function SectionCard({ id, label, Art, cover, coverBg, title, author, date, form
           )}
         </div>
         <h2 className="card-title">{title}</h2>
+        {snippet && <p className="card-excerpt">{snippet}</p>}
         <p className="card-meta">
           Por {author}
           <br />

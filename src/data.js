@@ -53,6 +53,28 @@ export const markdownArticles = Object.entries(rawMarkdownModules)
 
 const markdownById = new Map(markdownArticles.map((article) => [article.id, article]))
 
+function stripInlineMarkdown(text) {
+  return String(text || '')
+    .replace(/!\[[^\]]*\]\([^)]+\)/g, '')
+    .replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')
+    .replace(/[*_`>#~]+/g, '')
+    .replace(/\s+/g, ' ')
+    .trim()
+}
+
+function extractOpeningText(md) {
+  const paragraphs = (md.blocks || [])
+    .filter((block) => block.type === 'paragraph' && block.text)
+    .map((block) => stripInlineMarkdown(block.text))
+    .filter((text) => text && !/^com informações/i.test(text))
+
+  if (paragraphs.length > 0) {
+    const joined = paragraphs.slice(0, 2).join(' ')
+    return joined.length > 420 ? `${joined.slice(0, 417).trimEnd()}…` : joined
+  }
+  return stripInlineMarkdown(md.lead || '')
+}
+
 function toPublicationItem(md, index) {
   const categoryObj = categories.find((c) => c.slug === md.category) || categories[0]
   const isPodcast = categoryObj.slug === 'podcasts'
@@ -70,6 +92,7 @@ function toPublicationItem(md, index) {
     kicker: md.kicker || `${md.format || 'Hardnews'} · ${categoryObj.label}`,
     title: md.title || md.id,
     lead: md.lead || '',
+    excerpt: extractOpeningText(md),
     quote: md.quote || '',
     author: md.author || 'Redação Rio Mundo',
     date: md.date || '',
