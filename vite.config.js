@@ -4,6 +4,7 @@ import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
+import { generateSocialPages } from './scripts/generate-social-pages.mjs'
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
 const CONTENT_DIR = path.resolve(__dirname, 'src/content')
@@ -252,7 +253,37 @@ function rioMundoEditorApiPlugin() {
   }
 }
 
+function rioMundoSocialCardsPlugin() {
+  let outDir = path.resolve(__dirname, 'dist')
+  return {
+    name: 'riomundo-social-cards',
+    configResolved(config) {
+      outDir = path.resolve(config.root, config.build.outDir)
+    },
+    configureServer(server) {
+      server.middlewares.use((req, res, next) => {
+        if (!req.url) return next()
+        const match = req.url.match(/^\/(?:[^/]+\/)?materia\/([^/?#]+)\/?(?:\?.*)?$/)
+        if (match) {
+          const slug = decodeURIComponent(match[1])
+          res.statusCode = 302
+          res.setHeader('Location', `/#materia/${encodeURIComponent(slug)}`)
+          res.end()
+          return
+        }
+        next()
+      })
+    },
+    closeBundle() {
+      const result = generateSocialPages({ rootDir: __dirname, distDir: outDir })
+      console.log(
+        `[riomundo-social-cards] ${result.generated} página(s) de embed X/OG gerada(s) em ${path.relative(__dirname, path.join(outDir, 'materia'))} (${result.siteUrl})`,
+      )
+    },
+  }
+}
+
 export default defineConfig({
   base: process.env.VITE_BASE_PATH || './',
-  plugins: [react(), rioMundoEditorApiPlugin()],
+  plugins: [react(), rioMundoEditorApiPlugin(), rioMundoSocialCardsPlugin()],
 })
