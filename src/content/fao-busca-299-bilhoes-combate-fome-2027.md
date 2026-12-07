@@ -12,7 +12,7 @@ format: Hardnews
 desk: Mundo
 cover: /uploads/fao-busca-299-bilhoes-combate-fome-2027.jpg
 coverAlt: "FAO pede US$ 2,99 bilhões para retirar 80 milhões de pessoas da fome em 2027"
-caption: "Foto: Agriculture in Brazil / Wikipédia (EN) / Wikimedia Commons"
+caption: "Foto: USDAgov / Wikimedia Commons / (Public domain)"
 ---
 
 A Organização das Nações Unidas para a Alimentação e Agricultura (FAO) lançou um apelo global de US$ 2,99 bilhões para 2027 com o objetivo de retirar 80 milhões de pessoas da insegurança alimentar aguda em 54 países e territórios. Segundo informações da ONU News, a iniciativa prioriza a proteção e a recuperação da produção agrícola local em áreas atingidas por crises humanitárias e extremos climáticos.
