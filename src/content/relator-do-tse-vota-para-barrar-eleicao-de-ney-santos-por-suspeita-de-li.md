@@ -11,7 +11,7 @@ format: Hardnews
 desk: Brasil
 cover: /uploads/relator-do-tse-vota-para-barrar-eleicao-de-ney-santos-por-suspeita-de-li.jpg
 coverAlt: Relator do TSE vota para barrar eleição de Ney Santos por suspeita de ligação com PCC e anular votos do ex-prefeito
-caption: "Foto: Albertoleoncio / Wikimedia Commons / (CC BY-SA 4.0)"
+caption: "Foto: Senado Federal / Wikimedia Commons / (CC BY 2.0)"
 ---
 
 Ney Santos, ex-prefeito de Embu e acusado de ligação com o PCC, é eleito deputado federal com 38ª maior votação em SP.

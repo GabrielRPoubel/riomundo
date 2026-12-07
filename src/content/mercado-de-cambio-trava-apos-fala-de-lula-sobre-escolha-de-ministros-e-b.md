@@ -11,7 +11,7 @@ format: Hardnews
 desk: Brasil
 cover: /uploads/mercado-de-cambio-trava-apos-fala-de-lula-sobre-escolha-de-ministros-e-b.jpg
 coverAlt: Mercado de câmbio trava após fala de Lula sobre escolha de ministros e BC intervém com leilão de dólar
-caption: "Foto: Alexander-93 / Wikimedia Commons / (CC BY-SA 4.0)"
+caption: "Foto: twiga-swala / Flickr"
 ---
 
 Mesmo com a aprovação do ajuste fiscal pelo Senado Federal, o mercado cambial segue pressionado nesta quinta-feira (19) por causa de declarações do presidente Luiz Inácio Lula da Silva (PT) sobre o timing de anúncio de sua nova equipe, principalmente quem será o novo ministro da Fazenda.

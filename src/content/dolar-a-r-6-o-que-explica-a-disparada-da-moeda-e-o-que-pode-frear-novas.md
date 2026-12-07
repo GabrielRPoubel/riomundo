@@ -11,7 +11,7 @@ format: Hardnews
 desk: Brasil
 cover: /uploads/dolar-a-r-6-o-que-explica-a-disparada-da-moeda-e-o-que-pode-frear-novas.jpg
 coverAlt: "Dólar a R$ 6: o que explica a disparada da moeda e o que pode frear novas altas?"
-caption: "Foto: The Military Exchange Bureau. / Wikimedia Commons / (Public domain)"
+caption: "Foto: Plano Real / Wikipédia (PT) / Wikimedia Commons"
 ---
 
 O dólar voltou a flertar com os R$ 6 no Brasil, depois de ficar quase 19% mais caro em pouco mais de um mês. A moeda americana chegou a ultrapassar essa marca nesta segunda-feira (23), mas recuou e encerrou o dia a R$ 5,9262.

@@ -11,7 +11,7 @@ format: Hardnews
 desk: Mundo
 cover: /uploads/coreia-do-norte-expulsa-chefe-de-escritorio-diplomatico-suico.jpg
 coverAlt: Coreia do Norte expulsa chefe de escritório diplomático suíço
-caption: "Foto: (Stephan) at Flickr / Wikimedia Commons / (CC BY-SA 3.0)"
+caption: "Foto: Pyongyang / Wikipédia (PT) / Wikimedia Commons"
 ---
 
 Ministro das Relações Exteriores da Suíça, Ignazio Cassis, se reúne com a chanceler norte-coreana, Choe Son Hui, em Pyongyang, em 30 de outubro de 2026.

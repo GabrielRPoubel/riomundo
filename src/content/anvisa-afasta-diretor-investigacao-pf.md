@@ -12,7 +12,7 @@ format: Hardnews
 desk: Brasil
 cover: /uploads/anvisa-afasta-diretor-investigacao-pf.jpg
 coverAlt: Anvisa afasta diretor após investigação da PF por esquema em insumos de emagrecedores
-caption: "Foto: Anvisa / Wikimedia Commons / (CC BY-SA 3.0)"
+caption: "Foto: Senado Federal from Brasilia, Brazil / Wikimedia Commons / (CC BY 2.0)"
 ---
 
 A Agência Nacional de Vigilância Sanitária (Anvisa) informou o afastamento do diretor Daniel Meirelles Fernandes Pereira, responsável pela Gerência-Geral de Inspeção e Fiscalização Sanitária. O dirigente é alvo de investigações conduzidas pela Polícia Federal (PF) em torno de um suposto esquema de favorecimento a empresas no mercado de insumos para medicamentos agonistas do receptor de GLP-1, amplamente conhecidos como canetas emagrecedoras.

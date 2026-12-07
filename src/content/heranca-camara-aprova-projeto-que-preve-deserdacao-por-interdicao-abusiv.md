@@ -11,7 +11,7 @@ format: Hardnews
 desk: Brasil
 cover: /uploads/heranca-camara-aprova-projeto-que-preve-deserdacao-por-interdicao-abusiv.jpg
 coverAlt: "Herança: Câmara aprova projeto que prevê deserdação por 'interdição abusiva' de idosos; entenda"
-caption: "Foto: Scan by NYPL / Wikimedia Commons / (Public domain)"
+caption: "Foto: Bruno Spada / Câmara dos Deputados / Wikimedia Commons / (CC BY 3.0)"
 ---
 
 A Câmara dos Deputados aprovou nesta semana um projeti de lei que estabelece a perda do direito à herança para quem tentar interditar uma pessoa com o interesse de tomar ou desviar o patrimônio dela.

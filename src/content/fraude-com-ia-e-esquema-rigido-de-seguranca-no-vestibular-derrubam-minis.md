@@ -11,7 +11,7 @@ format: Hardnews
 desk: Mundo
 cover: /uploads/fraude-com-ia-e-esquema-rigido-de-seguranca-no-vestibular-derrubam-minis.jpg
 coverAlt: Fraude com IA e esquema rígido de segurança no vestibular derrubam ministro da Educação na Coreia do Sul
-caption: "Foto: Fengychen / Wikimedia Commons / (CC BY-SA 4.0)"
+caption: "Foto: Seoul National University of Science and Technology / Wikipédia (EN) / Wikimedia Commons"
 ---
 
 O ministro da Educação da Coreia do Sul renunciou ao cargo neste domingo (22) após uma crise provocada por uma fraude com inteligência artificial em provas e pelas medidas rígidas adotadas às pressas para conter novas trapaças no vestibular nacional.

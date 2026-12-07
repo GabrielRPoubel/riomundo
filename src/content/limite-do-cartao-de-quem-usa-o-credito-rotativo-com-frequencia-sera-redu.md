@@ -11,7 +11,7 @@ format: Hardnews
 desk: Brasil
 cover: /uploads/limite-do-cartao-de-quem-usa-o-credito-rotativo-com-frequencia-sera-redu.jpg
 coverAlt: Limite do cartão de quem usa o crédito rotativo com frequência será reduzido; entenda a mudança
-caption: "Foto: 運動会プロテインパワー / Wikimedia Commons / (CC BY-SA 4.0)"
+caption: "Foto: Mike Mozart from Funny YouTube, USA / Wikimedia Commons / (CC BY 2.0)"
 ---
 
 A partir de 1º de julho de 2027, os bancos terão de reduzir gradualmente o limite de clientes que recorrerem frequentemente ao rotativo do cartão.

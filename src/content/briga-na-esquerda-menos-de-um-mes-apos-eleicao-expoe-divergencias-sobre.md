@@ -11,7 +11,7 @@ format: Hardnews
 desk: Brasil
 cover: /uploads/briga-na-esquerda-menos-de-um-mes-apos-eleicao-expoe-divergencias-sobre.jpg
 coverAlt: Briga na esquerda menos de um mês após eleição expõe divergências sobre rumos do governo Lula 4
-caption: "Foto: Unknown author Unknown author / Wikimedia Commons / (CC BY 3.0)"
+caption: "Foto: Senado Federal / Wikimedia Commons / (CC BY 2.0)"
 ---
 
 Presidente Lula durante cerimônia no Palácio do Planalto nesta quinta-feira (19).

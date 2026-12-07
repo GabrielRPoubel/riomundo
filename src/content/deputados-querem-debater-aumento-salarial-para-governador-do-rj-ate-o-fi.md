@@ -11,7 +11,7 @@ format: Hardnews
 desk: Rio
 cover: /uploads/deputados-querem-debater-aumento-salarial-para-governador-do-rj-ate-o-fi.jpg
 coverAlt: Deputados querem debater aumento salarial para governador do RJ até o fim do ano; percentual de reajuste ainda não foi
-caption: "Foto: Assessoria de Comunicação / Wikimedia Commons / (CC BY-SA 3.0)"
+caption: "Foto: Palácio Tiradentes / Wikipédia (PT) / Wikimedia Commons"
 ---
 
 Deputados estaduais do Rio de Janeiro discutem a possibilidade de aprovar, até o fim de 2026, um reajuste salarial para o governador, o vice-governador e os secretários de Estado.

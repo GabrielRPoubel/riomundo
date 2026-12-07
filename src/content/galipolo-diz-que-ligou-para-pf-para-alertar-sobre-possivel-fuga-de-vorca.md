@@ -11,7 +11,7 @@ format: Hardnews
 desk: Brasil
 cover: /uploads/galipolo-diz-que-ligou-para-pf-para-alertar-sobre-possivel-fuga-de-vorca.jpg
 coverAlt: Galípolo diz que ligou para PF para alertar sobre possível fuga de Vorcaro
-caption: "Foto: Governo do Brasil/Banco Central do Brasil/Museu de Valores do Banco Ce / Wikimedia Commons / (Public domain)"
+caption: "Foto: Wesley Mcallister / Flickr"
 ---
 
 O presidente do Banco Central, Gabriel Galípolo, afirmou à Polícia Federal que alertou a corporação sobre a suspeita de que Daniel Vorcaro, ex-dono do Banco Master, poderia tentar fugir do país.

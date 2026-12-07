@@ -11,7 +11,7 @@ format: Hardnews
 desk: Brasil
 cover: /uploads/apenas-uma-em-cada-4-cidades-brasileiras-tem-plano-de-acao-para-desastre.jpg
 coverAlt: "Apenas uma em cada 4 cidades brasileiras tem plano de ação para desastres naturais, diz IBGE"
-caption: "Foto: Studio os Dois, Casa do Amador, Sioma / Wikimedia Commons / (Public domain)"
+caption: "Foto: Enchentes no Rio Grande do Sul em 2024 / Wikipédia (PT) / Wikimedia Commons"
 ---
 
 Apenas uma em cada quatro cidades brasileiras tem um plano contra enchentes. É o que mostra uma pesquisa divulgada nesta quarta-feira (25) pelo IBGE.

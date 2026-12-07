@@ -11,7 +11,7 @@ format: Hardnews
 desk: Rio
 cover: /uploads/mpe-defende-rejeicao-de-recurso-de-coligacao-de-paes-que-pede-2-turno-no.jpg
 coverAlt: MPE defende rejeição de recurso de coligação de Paes que pede 2º turno no RJ
-caption: "Foto: Ministério da Ciência, Tecnologia e Inovação from Brasília - DF, Brasi / Wikimedia Commons / (CC BY 2.0)"
+caption: "Foto: Centro (Rio de Janeiro) / Wikipédia (PT) / Wikimedia Commons"
 ---
 
 O Ministério Público Eleitoral (MPE) se manifestou neste domingo (22) pela rejeição de um recurso da coligação de Eduardo Paes que questiona a exclusão dos votos de Anthony Garotinho do cálculo da votação válida para o governo do Rio de Janeiro.

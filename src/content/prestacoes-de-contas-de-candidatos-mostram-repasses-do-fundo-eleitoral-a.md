@@ -11,7 +11,7 @@ format: Hardnews
 desk: Brasil
 cover: /uploads/prestacoes-de-contas-de-candidatos-mostram-repasses-do-fundo-eleitoral-a.jpg
 coverAlt: Prestações de contas de candidatos mostram repasses do Fundo Eleitoral acima dos valores recebidos por partidos
-caption: "Foto: Palácio do Planalto / Wikimedia Commons / (CC BY 2.0)"
+caption: "Foto: Defensoria Pública da União - DPU / Flickr"
 ---
 
 As prestações de contas dos candidatos nas eleições de 2026 apresentam divergências entre os valores declarados como recursos do Fundo Especial de Financiamento de Campanha (FEFC), o Fundo Eleitoral, e as quantias distribuídas aos partidos pelo Tribunal Superior Eleitoral (TSE).

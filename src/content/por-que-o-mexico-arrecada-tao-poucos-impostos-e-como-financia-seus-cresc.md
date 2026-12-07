@@ -11,7 +11,7 @@ format: Hardnews
 desk: Mundo
 cover: /uploads/por-que-o-mexico-arrecada-tao-poucos-impostos-e-como-financia-seus-cresc.jpg
 coverAlt: Por que o México arrecada tão poucos impostos (e como financia seus crescentes benefícios sociais)
-caption: "Foto: Infrogmation / Wikimedia Commons / (CC BY-SA 4.0)"
+caption: "Foto: Blooderice / Wikimedia Commons / (CC BY-SA 3.0)"
 ---
 
 Uma das ferramentas mais antigas da gestão pública. Seu propósito é garantir serviços de luz, água ou ordem pública. Mas, no México, ele é conhecido como uma "anomalia fiscal".

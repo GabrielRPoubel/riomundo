@@ -11,7 +11,7 @@ format: Hardnews
 desk: Brasil
 cover: /uploads/entenda-projeto-de-ajuste-fiscal-de-ate-r-56-bilhoes-para-governo-lula-a.jpg
 coverAlt: Entenda projeto de ajuste fiscal de até R$ 56 bilhões para governo Lula aprovado pela Câmara
-caption: "Foto: Luis Dantas / Wikimedia Commons / (Public domain)"
+caption: "Foto: Agência Senado from Brasilia, Brazil / Wikimedia Commons / (CC BY 2.0)"
 ---
 
 A Câmara dos Deputados aprovou nesta segunda-feira (23) o projeto de lei que realiza um ajuste fiscal nas contas públicas para que seja possível cumprir a meta do orçamento de 2027.

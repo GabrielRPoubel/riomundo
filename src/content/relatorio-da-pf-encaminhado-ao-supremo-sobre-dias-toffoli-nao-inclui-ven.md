@@ -11,7 +11,7 @@ format: Hardnews
 desk: Brasil
 cover: /uploads/relatorio-da-pf-encaminhado-ao-supremo-sobre-dias-toffoli-nao-inclui-ven.jpg
 coverAlt: Relatório da PF encaminhado ao Supremo sobre Dias Toffoli não inclui venda de cotas do resort Tayayá a fundo ligado a
-caption: "Foto: Agência Senado from Brasilia, Brazil / Wikimedia Commons / (CC BY 2.0)"
+caption: "Foto: Supremo Tribunal Federal / Wikipédia (PT) / Wikimedia Commons"
 ---
 
 O documento foi entregue na semana passada pelo diretor-geral da Polícia Federal, Andrei Rodrigues, ao presidente do STF - Supremo Tribunal Federal, ministro Edson Fachin.

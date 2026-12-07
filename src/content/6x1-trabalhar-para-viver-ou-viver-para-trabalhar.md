@@ -11,7 +11,7 @@ format: Opinião
 desk: Opinião
 cover: /uploads/6x1-trabalhar-para-viver-ou-viver-para-trabalhar.jpg
 coverAlt: "6x1: Trabalhar para viver ou viver para trabalhar?"
-caption: "Foto: Dan Lundberg / Wikimedia Commons / (CC BY-SA 2.0)"
+caption: "Foto: Justiça do Trabalho do Brasil / Wikipédia (PT) / Wikimedia Commons"
 ---
 
 O presidente do Senado, Davi Alcolumbre (União–AP), pretende promulgar na próxima semana a PEC do fim da jornada 6x1. Diante disso, precisamos refletir: **como isso afeta o brasileiro de verdade?** A resposta é mais complexa do que parece.

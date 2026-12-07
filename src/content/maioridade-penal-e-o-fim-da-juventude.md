@@ -11,7 +11,7 @@ format: Opinião
 desk: Opinião
 cover: /uploads/maioridade-penal-e-o-fim-da-juventude.jpg
 coverAlt: Maioridade Penal e o fim da juventude
-caption: "Foto: Bureau of Land Management / Wikimedia Commons / (Public domain)"
+caption: "Foto: História da educação no Brasil / Wikipédia (PT) / Wikimedia Commons"
 ---
 
 A redução da idade mínima de responsabilização do cidadão é uma pauta já antiga na política brasileira. Ainda em 2017, o então ascendente Jair Bolsonaro levantava a pauta como uma das suas principais bandeiras no combate à violência urbana no Brasil. A pauta, desde então, tem sido monopolizada pela direita, sem praticamente nenhuma resistência da oposição. Como devemos olhar para o assunto?

@@ -11,7 +11,7 @@ format: Hardnews
 desk: Brasil
 cover: /uploads/reforma-tributaria-e-fim-da-escala-6x1-podem-pressionar-inflacao-em-2027.jpg
 coverAlt: Reforma tributária e fim da escala 6x1 podem pressionar inflação em 2027; BC e equipe econômica monitoram impactos
-caption: "Foto: Wilfredo Rodríguez (Wilfredor) / Wikimedia Commons / (CC0)"
+caption: "Foto: No Frills (grocery store) / Wikipédia (EN) / Wikimedia Commons"
 ---
 
 O início do novo imposto sobre o consumo previsto na reforma tributária e o fim da escala 6x1 são apontados por economistas como fatores que podem pressionar a inflação no Brasil no começo de 2027.
