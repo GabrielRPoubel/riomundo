@@ -11,7 +11,7 @@ format: Hardnews
 desk: Mundo
 cover: /uploads/cuba-recebe-ajuda-humanitaria-medica-ue-onu.jpg
 coverAlt: UE e ONU enviam 36 toneladas de ajuda médica a Cuba em meio à crise sanitária
-caption: "Foto: Airman 1st Class Kenny Holston, U.S. Air Force / Wikimedia Commons / (Public domain)"
+caption: "Foto: Sede da Organização das Nações Unidas / Wikipédia (PT) / Wikimedia Commons"
 ---
 
 A União Europeia e a Organização das Nações Unidas enviaram conjuntamente 36 toneladas de ajuda humanitária a Cuba para mitigar a escassez aguda de medicamentos e insumos básicos no sistema público de saúde da ilha. Segundo informações divulgadas pela Euronews, a remessa foi coordenada pela Direção-Geral de Proteção Civil e Operações de Ajuda Humanitária da UE (ECHO) e pelo Fundo de População das Nações Unidas (UNFPA).
