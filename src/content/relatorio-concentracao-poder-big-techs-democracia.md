@@ -11,7 +11,7 @@ format: Hardnews
 desk: Brasil
 cover: /uploads/relatorio-concentracao-poder-big-techs-democracia.jpg
 coverAlt: Relatório aponta que domínio das big techs ameaça democracia e soberania do Estado
-caption: "Foto: Indrajit Das / Wikimedia Commons / (CC BY-SA 3.0)"
+caption: "Foto: Data center / Wikipédia (EN) / Wikimedia Commons"
 ---
 
 A concentração de mercado nas mãos das grandes empresas de tecnologia ameaça o funcionamento democrático, a autonomia digital dos Estados e a autodeterminação dos cidadãos, segundo o relatório Impactos estruturais dos algoritmos e da inteligência artificial na democracia e nos direitos humanos, divulgado nesta segunda-feira (7) pela Fundação Friedrich Ebert Brasil (FES Brasil) e pelo Instituto Vladimir Herzog (IVH). De autoria de Lucas Paolo Vilalta, doutor em Filosofia pela Universidade de São Paulo (USP), o levantamento analisa como sistemas automatizados passaram a mediar serviços essenciais usados por governos, empresas e usuários comuns.
