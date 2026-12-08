@@ -12,7 +12,7 @@ format: Hardnews
 desk: Brasil
 cover: /uploads/novo-ajuste-fiscal-100-bilhoes-divide-mercado-esquerda.jpg
 coverAlt: Ajuste fiscal de R$ 100 bilhões divide mercado e base aliada antes de votação no Congresso
-caption: "Foto: Agência Senado from Brasilia, Brazil / Wikimedia Commons / (CC BY 2.0)"
+caption: "Foto: Senado Federal / Wikimedia Commons / (CC BY 2.0)"
 ---
 
 O pacote complementar de ajuste fiscal apresentado pela equipe econômica do governo federal, com impacto estimado de R$ 100 bilhões entre contenção de despesas e aumento de receitas, abriu frentes de desgaste simultâneas com o mercado financeiro e com setores da própria base aliada antes mesmo de ser analisado pelo Congresso Nacional.
