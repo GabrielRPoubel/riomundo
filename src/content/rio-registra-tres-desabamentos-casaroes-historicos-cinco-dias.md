@@ -12,7 +12,7 @@ format: Hardnews
 desk: Rio
 cover: /uploads/rio-registra-tres-desabamentos-casaroes-historicos-cinco-dias.jpg
 coverAlt: Rio registra três desabamentos em imóveis históricos em cinco dias e expõe risco urbano
-caption: "Foto: Casa Branca / Wikipédia (PT) / Wikimedia Commons"
+caption: "Foto: Fulviusbsas / Wikimedia Commons / (Public domain)"
 ---
 
 O Rio de Janeiro registrou três desabamentos parciais em imóveis antigos no intervalo de cinco dias, atingindo construções no Centro, em Santa Teresa e no Cosme Velho. De acordo com reportagem do portal g1 Rio de Janeiro e do telejornal RJ2, a sequência de incidentes evidencia a deterioração estrutural de casarões históricos e amplia a cobrança por medidas efetivas de preservação e segurança urbana.
