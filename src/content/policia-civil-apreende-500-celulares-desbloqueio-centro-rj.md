@@ -11,7 +11,7 @@ format: Hardnews
 desk: Rio
 cover: /uploads/policia-civil-apreende-500-celulares-desbloqueio-centro-rj.jpg
 coverAlt: Polícia Civil apreende mais de 500 celulares em operação contra desbloqueio no Centro do Rio
-caption: "Foto: Rodrigo Soldon / Wikimedia Commons / (CC BY 2.0)"
+caption: "Foto: EUDOXIO / Wikimedia Commons / (CC BY-SA 3.0)"
 ---
 
 A Polícia Civil do Rio de Janeiro realizou na manhã desta terça-feira (8) uma operação contra uma rede de receptação, desbloqueio e revenda de celulares roubados e furtados. Logo nas primeiras horas da ação, os agentes apreenderam mais de 500 aparelhos e prenderam um suspeito em flagrante em São Gonçalo, na Região Metropolitana, segundo informações divulgadas pelo portal g1.
