@@ -11,7 +11,7 @@ format: Hardnews
 desk: Brasil
 cover: /uploads/anvisa-suspende-lotes-antibioticos-amoxicilina-hytamicina.jpg
 coverAlt: Anvisa suspende venda e recolhe lotes de dois antibióticos por falhas de qualidade
-caption: "Foto: Medicamento / Wikipédia (PT) / Wikimedia Commons"
+caption: "Foto: Sage Ross / Wikimedia Commons / (CC BY-SA 3.0)"
 ---
 
 A Agência Nacional de Vigilância Sanitária (Anvisa) determinou a suspensão da venda, distribuição e uso de lotes de dois antibióticos e de um medicamento injetável após identificar desvios de qualidade em análises laboratoriais. Conforme noticiado pela Agência Brasil com base em publicação do Diário Oficial da União desta segunda-feira (7), as medidas abrangem produtos das farmacêuticas Ranbaxy e Hypofarma.
