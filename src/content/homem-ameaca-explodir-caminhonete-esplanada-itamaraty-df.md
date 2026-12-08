@@ -11,7 +11,7 @@ format: Hardnews
 desk: Brasil
 cover: /uploads/homem-ameaca-explodir-caminhonete-esplanada-itamaraty-df.jpg
 coverAlt: Ameaça de explosão fecha Esplanada dos Ministérios e leva à evacuação ao lado do Itamaraty
-caption: "Foto: André Gustavo Stumpf / Wikimedia Commons / (CC BY 2.0)"
+caption: "Foto: Gabriel Fernandes from São Paulo, Brasil / Wikimedia Commons / (CC BY-SA 2.0)"
 ---
 
 A Polícia Militar do Distrito Federal interditou na manhã desta terça-feira (8) um trecho da Esplanada dos Ministérios, em Brasília, após um homem estacionar uma caminhonete branca diante do Palácio do Itamaraty e ameaçar atear fogo ao veículo e a si próprio. Segundo informações da Agência Brasil, o motorista exigia ser recebido por alguma autoridade federal.
