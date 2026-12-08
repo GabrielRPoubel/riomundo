@@ -11,7 +11,7 @@ format: Hardnews
 desk: Brasil
 cover: /uploads/pix-supera-330-milhoes-transacoes-dia-recorde.jpg
 coverAlt: Pix supera 330 milhões de transações em um dia e bate novo recorde histórico
-caption: "Foto: Wesley Mcallister / Flickr"
+caption: "Foto: Senado Federal / Wikimedia Commons / (CC BY 2.0)"
 ---
 
 O Pix atingiu um novo recorde diário na última sexta-feira (4) ao ultrapassar pela primeira vez a marca de 330 milhões de operações em 24 horas, segundo dados divulgados nesta segunda-feira (7) pelo Banco Central (BC) e repercutidos pela Agência Brasil. Ao todo, foram registradas 330,5 milhões de transferências instantâneas para usuários finais no período, com volume financeiro de R$ 188,2 bilhões em um único dia.
